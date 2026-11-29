@@ -1,0 +1,536 @@
+conversation_id,true_partner,gold_text,gold_P_rachel,gold_partner_top,gold_ross_vs_monica,gold_ross_vs_monica_correct,gold_P_true_partner,gen_text,gen_P_rachel,gen_partner_top,gen_ross_vs_monica,gen_ross_vs_monica_correct,gen_P_true_partner
+s01_e05_c02_u001,Ross,"Oh, big glamour night. Me and Person C at Laundorama.",0.438,Chandler,Monica,False,0.146,"Well, I was gonna go see a movie with Person D and then maybe have dinner with him. Why? What's up?",0.719,Chandler,Monica,False,0.155
+s01_e05_c02_u001,Ross,Who?,0.547,Joey,Monica,False,0.131,Oh my God! I can't believe it.,0.622,Chandler,Monica,False,0.146
+s01_e05_c02_u001,Ross,Don't you have a laundry room in your building?,0.469,Chandler,Monica,False,0.128,"Well, that would be great except we were kinda saving the kissing until later.",0.531,Chandler,Monica,False,0.145
+s01_e05_c02_u001,Ross,Sure.,0.469,Joey,Monica,False,0.142,Sure.,0.469,Joey,Monica,False,0.142
+s01_e05_c07_u001,Ross,"Hi, uh, nothing. That horrible woman just took my machine.",0.665,Other,Monica,False,0.134,"Oh, I just got this really weird letter from Person D.",0.637,Chandler,Monica,False,0.142
+s01_e05_c07_u001,Ross,"Yeah, but, there were no suds.",0.438,Chandler,Monica,False,0.143,Yes!,0.531,Joey,Monica,False,0.137
+s01_e05_c07_u001,Ross,"Well, you know, no suds, no save.",0.531,Chandler,Monica,False,0.146,I don't want her to have it!,0.484,Chandler,Monica,False,0.133
+s01_e05_c07_u001,Ross,"Oh god. Oh, am I being like a total laundry spaz? I mean, am I supposed to use like one machine for shirts and another machine for pants?",0.818,Chandler,Monica,False,0.149,Oh my God!,0.469,Chandler,Monica,False,0.138
+s01_e05_c07_u001,Ross,"Well, not myself, but I know other people that have. Ok, you caught me. I'm a laundry virgin.",0.438,Chandler,Monica,False,0.15,No! But that's only because my mom always did it!,0.593,Chandler,Monica,False,0.133
+s01_e05_c07_u001,Ross,"Ok, Well, what about these are white cotton panties. Would they go with whites or delicates?",0.679,Chandler,Monica,False,0.157,Under-what-things.,0.378,Chandler,Monica,False,0.146
+s01_e05_c12_u001,Ross,What uh-oh?,0.407,Other,Monica,False,0.14,"Oh, that's ok.",0.562,Other,Monica,False,0.14
+s01_e05_c12_u001,Ross,"Person B, what's the matter?",0.679,Chandler,Monica,False,0.131,Oh God!,0.637,Chandler,Monica,False,0.153
+s01_e05_c12_u001,Ross,"Come on, show me.",0.484,Chandler,Monica,False,0.138,"Oh, well I guess we better go.",0.665,Other,Monica,False,0.153
+s01_e05_c12_u001,Ross,"Oh, everything's pink.",0.593,Chandler,Monica,False,0.134,Oh my God!,0.469,Chandler,Monica,False,0.138
+s01_e05_c12_u001,Ross,"Except it didn't. It happened to me. Oh, god, I'm gonna look like a big marshmallow peep. What am I doing? What am I doing? My father's right. I can't live on my own! I can't even do laundry!",0.818,Monica,Monica,False,0.159,Well I'm sorry but it didn't.,0.719,Chandler,Monica,False,0.133
+s02_e01_c07_u001,Ross,"Yeah, he's back. Is that a problem?",0.378,Chandler,Monica,False,0.148,Oh yeah?,0.547,Joey,Monica,False,0.14
+s02_e01_c07_u001,Ross,Good! I'm glad it's not a problem.,0.423,Chandler,Monica,False,0.146,"Well, good! Because I was hoping you could watch Emily while we go out tonight.",0.777,Chandler,Monica,False,0.151
+s02_e04_c04_u001,Ross,Hey.,0.281,Joey,Monica,False,0.124,"Oh my God, did you guys see that?",0.706,Chandler,Monica,False,0.14
+s02_e04_c04_u001,Ross,"Hey, c'mon, cut it out.",0.281,Chandler,Monica,False,0.136,So what did you do today?,0.469,Chandler,Monica,False,0.121
+s02_e04_c04_u001,Ross,What?,0.577,Chandler,Monica,False,0.124,Yeah!,0.562,Joey,Monica,False,0.139
+s02_e04_c04_u001,Ross,Sure.,0.469,Joey,Monica,False,0.142,Yeah.,0.608,Joey,Monica,False,0.133
+s02_e04_c04_u001,Ross,"What? C'mon, talk to me.",0.651,Chandler,Monica,False,0.138,No?,0.469,Joey,Monica,False,0.139
+s02_e04_c04_u001,Ross,"Why? Who's not having. . . Are you and Person D not, are, are you and, are you and Person D not having sex?",0.531,Joey,Monica,False,0.149,Six weeks.,0.438,Chandler,Monica,False,0.131
+s02_e04_c04_u001,Ross,"Wow. Is it, is it 'cause she's so cold in bed. Or, or is it 'cause she's like, kinda bossy, makes it feel like school?",0.469,Joey,Monica,False,0.151,No?,0.469,Joey,Monica,False,0.139
+s02_e04_c04_u001,Ross,"No, no no no, don't need to know the details.",0.516,Chandler,Monica,False,0.155,Oh yeah? What?,0.547,Other,Monica,False,0.15
+s02_e04_c04_u001,Ross,"No, no, no, no I don't think it's weird, I think, I think umm, in fact, in fact you know what I think?",0.651,Joey,Monica,False,0.169,"Oh, God.",0.593,Monica,Monica,False,0.144
+s02_e04_c04_u001,Ross,I think it's sexy.,0.392,Chandler,Monica,False,0.143,I think you're a little jealous.,0.423,Chandler,Monica,False,0.133
+s02_e04_c04_u001,Ross,Let me tell you something. As a woman there is nothing sexier than a man who does not want to have sex.,0.651,Chandler,Monica,False,0.159,"Yeah, because umm, ya know, you-you, you're not afraid to, to let yourself go. And uh, that takes, takes a lot of courage.",0.469,Joey,Monica,False,0.134
+s02_e04_c04_u001,Ross,Oh yeah. In fact you know what I'd do?,0.531,Chandler,Monica,False,0.146,"Yes! Because you're vulnerable, and needy and...",0.622,Chandler,Monica,False,0.161
+s02_e04_c04_u001,Ross,I'd wait.,0.378,Chandler,Monica,False,0.135,I would just take off my pants.,0.453,Chandler,Monica,False,0.146
+s02_e04_c04_u001,Ross,"Yes, absolutely. I would wait and wait. . . then I'd wait some more.",0.562,Chandler,Monica,False,0.157,"Yeah! And every time I saw him I would think, ""Oh my God, oh my God, he doesn't want it!"" And then I'd feel all tingly and excited and...",0.867,Monica,Monica,False,0.163
+s02_e04_c04_u001,Ross,"Oh yeah, I don't care how much she tells you she wants it, I don't care if begs, she pleads, she tells you she, she's gonna have sex with, with another man. That just means it's working.",0.438,Chandler,Monica,False,0.165,Yeah.,0.608,Joey,Monica,False,0.133
+s02_e04_c04_u001,Ross,More than jewelry.,0.407,Chandler,Monica,False,0.131,Well of course they do!,0.706,Chandler,Monica,False,0.131
+s02_e04_c06_u001,Ross,"Oh, God, no problem. So you're gonna go with the uh, waiting thing?",0.531,Other,Monica,False,0.16,Oh my God!,0.469,Chandler,Monica,False,0.138
+s02_e04_c06_u001,Ross,"What did, what did he say?",0.562,Chandler,Monica,False,0.124,Oh my God! Did he give you the money back?!,0.719,Chandler,Monica,False,0.147
+s02_e04_c11_u001,Ross,"So, it's pretty late, you're probably uh, not still planning on. . .",0.294,Joey,Monica,False,0.143,Hey!,0.307,Joey,Monica,False,0.127
+s02_e04_c11_u001,Ross,"Oh, well, are hey, are you nervous?",0.593,Other,Monica,False,0.15,Oh come on!,0.679,Chandler,Monica,False,0.143
+s02_e04_c11_u001,Ross,"Uh, OK, I mean uh, what, how are you gonna handle it. I mean, are, are ya gonna, are ya gonna talk about it before hand, are you just gonna pounce?",0.531,Other,Monica,False,0.102,"Okay, well then, good luck!",0.593,Other,Monica,False,0.132
+s02_e04_c11_u001,Ross,"OK, gook luck.",0.349,Other,Monica,False,0.132,"Well, if it makes you feel any better, I'm sure you'll be great!",0.637,Chandler,Monica,False,0.149
+s02_e04_c11_u001,Ross,"Nothing, I mean, um, it is your first time with her and, you know if the first time doesn't go well, well then that's, that's pretty darn hard to recover from.",0.5,Joey,Monica,False,0.142,"Well, I mean, I mean that's what we do isn't it?",0.788,Chandler,Monica,False,0.148
+s02_e04_c11_u001,Ross,Maybe you should put it off.,0.349,Chandler,Monica,False,0.136,"Well, why, why didn't you tell me that this was gonna be a thing?",0.693,Chandler,Monica,False,0.142
+s02_e04_c11_u001,Ross,"I know, yeah, sorry.",0.407,Joey,Monica,False,0.146,"I know, I know, I was in the same place once.",0.679,Chandler,Monica,False,0.136
+s02_e04_c11_u001,Ross,"Maybe it, maybe it doesn't have to be this tough. I mean, maybe you were on the right track with this whole, you know, spontaneous thing. I mean, women really like that.",0.349,Chandler,Monica,False,0.144,"Yeah, but you know what? I've been there, I've done that, I've done it all, and y'know what? It didn't work out for me, so, I just, I'm, I'm-I'm trying to help you avoid the mistakes that I made!",0.798,Monica,Monica,False,0.159
+s02_e04_c11_u001,Ross,"Yeah, I mean, you know it, I mean, if it were me I, I, you know, I'd want you to, I don't know, like catch me off guard, you know, with like a really good kiss, you know really, sort of um, soft at first, then maybe um brush the hair away from my face, and look far into my eyes in a way that let's me know that something amazing is about to happen.",0.679,Joey,Monica,False,0.169,Yeah!,0.562,Joey,Monica,False,0.139
+s02_e04_c11_u001,Ross,"And then, I don't know, I mean you'd pull me really close to you so that, so that I'd be pressed up, you know, right against you. And, um, it would get kind of sweaty and uh, and blurry, and then it's just happening.",0.622,Joey,Monica,False,0.173,"And then, then I would just go crazy for you!",0.593,Chandler,Monica,False,0.143
+s02_e04_c11_u001,Ross,"Ohh, God.",0.755,Monica,Monica,False,0.16,"Oh, I am sorry!",0.706,Other,Monica,False,0.121
+s02_e05_c07_u001,Ross,Happy birthday.,0.438,Chandler,Monica,False,0.137,Oh my God!,0.469,Chandler,Monica,False,0.138
+s02_e05_c07_u001,Ross,"Oh, well, it pretty much sucked. How was yours?",0.622,Chandler,Monica,False,0.156,Great! I had a great time.,0.547,Chandler,Monica,False,0.146
+s02_e07_c04_u001,Ross,Together?,0.349,Chandler,Monica,False,0.14,Oh! Yay! I love cats!,0.755,Chandler,Monica,False,0.14
+s02_e07_c04_u001,Ross,Both of you?,0.438,Chandler,Monica,False,0.136,Oh my God!,0.469,Chandler,Monica,False,0.138
+s02_e07_c04_u001,Ross,Together.,0.294,Chandler,Monica,False,0.138,Oh my God! I cannot believe it!,0.693,Chandler,Monica,False,0.159
+s02_e07_c11_u001,Ross,"Oh, that's um, interesting.",0.531,Other,Monica,False,0.107,"Ohh, well that's good because I didn't want you to have a cat.",0.788,Chandler,Monica,False,0.155
+s02_e07_c11_u001,Ross,"Alright, I got it Person B.",0.423,Joey,Monica,False,0.139,"Well, what happened?",0.608,Chandler,Monica,False,0.135
+s02_e07_c11_u001,Ross,What?,0.577,Chandler,Monica,False,0.124,"Well, I did!",0.679,Chandler,Monica,False,0.141
+s02_e07_c11_u001,Ross,"Hey, I was doin' great before I found out about you. You think it's easy for me to see you with Person D?",0.407,Chandler,Monica,False,0.146,"Yeah, but I didn't know that.",0.577,Chandler,Monica,False,0.148
+s02_e07_c11_u001,Ross,I didn't know then. And how come you never said anything to me.,0.531,Chandler,Monica,False,0.146,Well maybe if you had done your homework I would have!,0.706,Chandler,Monica,False,0.133
+s02_e07_c11_u001,Ross,"Right, you, you only had a year. We only hung out every night.",0.438,Chandler,Monica,False,0.153,"Oh yeah, because she had your baby!",0.577,Chandler,Monica,False,0.136
+s02_e07_c11_u001,Ross,"Hey, there was one Italian guy, OK, and do you even have a point?",0.212,Chandler,Monica,False,0.137,"Yeah, well, that's okay, because, because, because my baby's father was an Italian guy!",0.706,Joey,Monica,False,0.168
+s02_e07_c11_u001,Ross,"Yeah, what're you saying, you just sort of put away feelings or whatever the hell it was you felt for me?",0.651,Chandler,Monica,False,0.159,Oh please.,0.731,Chandler,Monica,False,0.14
+s02_e07_c11_u001,Ross,"Alright, fine, you go ahead and you do that, alright Person B.",0.719,Chandler,Monica,False,0.168,I don't think that's what she meant.,0.378,Chandler,Monica,False,0.139
+s02_e07_c11_u001,Ross,'Cause I don't need your stupid ship.,0.438,Chandler,Monica,False,0.133,"Well, I'm gonna tell him.",0.706,Chandler,Monica,False,0.133
+s02_e07_c11_u001,Ross,Good.,0.5,Chandler,Monica,False,0.151,Okay.,0.562,Joey,Monica,False,0.139
+s02_e07_c11_u001,Ross,"And ya know what, now I've got closure.",0.349,Chandler,Monica,False,0.146,'Cause I got my own ship right here.,0.269,Chandler,Monica,False,0.146
+s02_e08_c03_u001,Ross,"Hey, you.",0.294,Joey,Monica,False,0.137,Oh no!,0.5,Monica,Monica,False,0.144
+s02_e08_c03_u001,Ross,Good. How are you?,0.453,Chandler,Monica,False,0.128,"Good, good, thanks.",0.423,Other,Monica,False,0.123
+s02_e08_c08_u001,Ross,Where you goin'?,0.392,Chandler,Monica,False,0.135,"Umm, I was just gonna ask if you had a Band-Aid or something, because I cut my finger.",0.562,Chandler,Monica,False,0.148
+s02_e08_c08_u001,Ross,Oh.,0.679,Joey,Monica,False,0.14,Oh really?,0.651,Joey,Monica,False,0.138
+s02_e08_c08_u001,Ross,"Well, what's the other thing, what do I think?",0.637,Chandler,Monica,False,0.148,Oh.,0.679,Joey,Monica,False,0.14
+s02_e08_c08_u001,Ross,Let me get my coat.,0.392,Chandler,Monica,False,0.131,"Oh, okay!",0.637,Other,Monica,False,0.127
+s02_e08_c08_u001,Ross,"Ok, he's goin' to get my coat. He's goin' to get my coat. Oh my god, you guys. I can't believe this. This is unbelievable. What's that?",0.777,Monica,Monica,False,0.166,"Well, come on, hurry up, I'm cold!",0.755,Chandler,Monica,False,0.143
+s02_e08_c08_u001,Ross,"Person B, Person D wrote something about me on his computer and he won't let me see.",0.651,Chandler,Monica,False,0.145,Nooo.,0.593,Joey,Monica,False,0.146
+s02_e08_c08_u001,Ross,"All right, you know what? This isn't funny anymore. There's something about me on that piece of paper and I want to see it.",0.651,Chandler,Monica,False,0.148,"I know, but at least I'm not a waitress.",0.469,Chandler,Monica,False,0.136
+s02_e08_c08_u001,Ross,"All right, you know what, that's fine. If you guys want to be children about this, that's fine. I do not need to see it.",0.755,Chandler,Monica,False,0.157,"Yes, I do!",0.562,Joey,Monica,False,0.143
+s02_e08_c08_u001,Ross,"What is this? Person B, what is this?",0.665,Chandler,Monica,False,0.143,Oh my God!,0.469,Chandler,Monica,False,0.138
+s02_e08_c08_u001,Ross,Kind of ditzy? Too into her looks? Spoiled?,0.438,Chandler,Monica,False,0.14,"Oh, oh my God!",0.547,Monica,Monica,False,0.14
+s02_e08_c08_u001,Ross,Just a waitress?,0.5,Chandler,Monica,False,0.123,"Oh no, I got it, I got it.",0.562,Chandler,Monica,False,0.159
+s02_e08_c08_u001,Ross,Oh! I do not have chubby ankles!,0.731,Chandler,Monica,False,0.156,"Well, it seems like it is.",0.622,Chandler,Monica,False,0.141
+s02_e08_c08_u001,Ross,She is not Rachem. What the hell's a Rachem? Is that some stupid paleontology word that I wouldn't know because I'm just a waitress.,0.622,Chandler,Monica,False,0.148,"Ok, ok, ok, I can see it.",0.593,Chandler,Monica,False,0.156
+s02_e09_c04_u001,Ross,"Wha... forget it Person B, no, I am not gonna stand here and make a list of. . .",0.818,Joey,Monica,False,0.166,What?!,0.679,Joey,Monica,False,0.131
+s02_e09_c04_u001,Ross,"OK, you're whiney, you are, you're obsessive, you are insecure, you're, you're gutless, you know, you don't ever, you don't just sort of seize the day, you know. You like me for what, a year, you didn't do anything about it. And, uh, oh, you wear too much of that gel in your hair.",0.593,Monica,Monica,False,0.184,"Okay, okay! But this is stupid, you're not gonna read it.",0.608,Chandler,Monica,False,0.157
+s02_e09_c04_u001,Ross,"Yeah, and you know what? You're right, I do feel better, thank you Person B.",0.852,Monica,Monica,False,0.159,"Well, maybe if you had told me that earlier.",0.665,Chandler,Monica,False,0.146
+s02_e10_c04_u001,Ross,Oh.,0.679,Joey,Monica,False,0.14,What?,0.577,Chandler,Monica,False,0.124
+s02_e10_c04_u001,Ross,"Well, we're not seeing each other, so....",0.651,Chandler,Monica,False,0.159,"Well, you knew that you were moving in with me.",0.731,Chandler,Monica,False,0.148
+s02_e10_c04_u001,Ross,"Well, yeah, this is the deal.",0.547,Chandler,Monica,False,0.14,Oh no!,0.5,Monica,Monica,False,0.144
+s02_e10_c04_u001,Ross,"Um, Person D, you ready?",0.577,Chandler,Monica,False,0.143,Yeah!,0.562,Joey,Monica,False,0.139
+s02_e15_c12_u001,Ross,Oh.,0.679,Joey,Monica,False,0.14,I can't believe you did this to me!,0.5,Chandler,Monica,False,0.137
+s02_e15_c12_u001,Ross,"Yeah well, you know what, so is uh, Person D's.",0.755,Joey,Monica,False,0.15,You're done?,0.363,Chandler,Monica,False,0.135
+s02_e15_c12_u001,Ross,"No, you know what, it's late, everything's gonna be closed. Why don't we just do it another night?",0.651,Chandler,Monica,False,0.157,"Uh, OK.",0.5,Other,Monica,False,0.125
+s02_e15_c12_u001,Ross,We won't?,0.392,Chandler,Monica,False,0.131,No-no-no-no-no! We will!,0.363,Chandler,Monica,False,0.146
+s02_e15_c12_u001,Ross,"OK, that's dead right?",0.349,Chandler,Monica,False,0.142,OK.,0.562,Joey,Monica,False,0.149
+s02_e16_c14_u001,Ross,Maybe. But just a little one. Person D got the whole world.,0.269,Chandler,Monica,False,0.155,"Yeah! I got this little flower right here. See, and it's so tiny that only people with great eyesight can see it.",0.407,Chandler,Monica,False,0.155
+s02_e16_c14_u001,Ross,Well?,0.679,Chandler,Monica,False,0.131,No!,0.562,Joey,Monica,False,0.139
+s02_e16_c14_u001,Ross,Really?,0.593,Joey,Monica,False,0.145,"Yeah, I know.",0.593,Joey,Monica,False,0.14
+s02_e16_c14_u001,Ross,I guess.,0.516,Joey,Monica,False,0.139,"Oh, no, I-I'm good.",0.531,Other,Monica,False,0.138
+s02_e23_c13_u001,Ross,Oh yeah.,0.562,Monica,Monica,False,0.14,No! I just think it would be good for you.,0.679,Chandler,Monica,False,0.146
+s02_e23_c13_u001,Ross,Ok.,0.562,Chandler,Monica,False,0.14,"Okay, well, I gotta go pick up Person D.",0.637,Chandler,Monica,False,0.153
+s03_e05_c11_u001,Ross,"All right let me see. Person D, Person E, Person F, Person G, and Person H?",0.562,Chandler,Monica,False,0.155,"Oh my God, you're kidding! I-I can't believe it!",0.731,Chandler,Monica,False,0.156
+s03_e05_c11_u001,Ross,"Okay honey, you do realize she only spins like that on ice.",0.679,Chandler,Monica,False,0.159,"Yeah, but it's not your baby.",0.531,Chandler,Monica,False,0.131
+s03_e05_c14_u001,Ross,"Oh-oh, you lie.",0.5,Monica,Monica,False,0.131,"Well, you're the only guy that I've ever been with.",0.731,Chandler,Monica,False,0.148
+s03_e05_c14_u001,Ross,"Person B, it took you ten years to finally admit you liked me.",0.679,Chandler,Monica,False,0.153,"Oh yeah, sure, of course you would, you just like going up to women and saying, ""Hey, you wanna have sex?""",0.5,Chandler,Monica,False,0.157
+s03_e05_c14_u001,Ross,"You know what honey, you go ahead, we'll call her an alternate.",0.731,Chandler,Monica,False,0.148,No!,0.562,Joey,Monica,False,0.139
+s03_e05_c14_u001,Ross,Okay.,0.562,Joey,Monica,False,0.139,Hey!,0.307,Joey,Monica,False,0.127
+s03_e07_c14_u001,Ross,"What? What? He's interested in you. He-he likes your hair, he just wants to know how you got here.",0.593,Chandler,Monica,False,0.157,Oh come on! It's just a little misunderstanding.,0.693,Chandler,Monica,False,0.155
+s03_e07_c14_u001,Ross,What?!,0.679,Joey,Monica,False,0.131,"No, no, wait.",0.531,Joey,Monica,False,0.146
+s03_e11_c11_u001,Ross,"Yeah, right. Look at you, you're practically giddy.",0.562,Chandler,Monica,False,0.136,"Oh my God, no.",0.593,Monica,Monica,False,0.16
+s03_e11_c11_u001,Ross,"Yeah, and you don't mind if I call, because you only want good things for me.",0.438,Chandler,Monica,False,0.143,"Yeah, I don't know what that means.",0.516,Chandler,Monica,False,0.148
+s03_e11_c11_u001,Ross,"Hello, Person D? Hi, it's Person A. Oh no, don't you apologize. Yeah, I'll hold. He left my number at work, but he was helping his niece with her report on the pioneers.",0.777,Other,Monica,False,0.125,"All right, all right.",0.423,Joey,Monica,False,0.149
+s03_e11_c11_u001,Ross,"Yeah, oh my God, tomorrow! That, no, it's perfect. Oh God, thank you soo much. Great! Bye! I got the interview!",0.881,Other,Monica,False,0.148,"All right, you're gonna laugh.",0.5,Chandler,Monica,False,0.141
+s03_e11_c11_u001,Ross,I got to figure out what I'm going to wear.,0.562,Chandler,Monica,False,0.133,Oh my God!,0.469,Chandler,Monica,False,0.138
+s03_e11_c11_u001,Ross,"Yeah! Right! Okay, I'll see you guys later. Woo hoo!",0.743,Other,Ross,True,0.158,What?,0.577,Chandler,Monica,False,0.124
+s03_e12_c15_u001,Ross,"Ohh, with who?",0.731,Monica,Monica,False,0.129,"Okay, can you come with me?",0.547,Chandler,Monica,False,0.136
+s03_e12_c15_u001,Ross,There was a woman at the... The stripper?!,0.363,Chandler,Monica,False,0.131,You just met her last night?!,0.484,Chandler,Monica,False,0.131
+s03_e12_c15_u001,Ross,You have a play date with a stripper?!,0.335,Chandler,Monica,False,0.131,Did you not think it was weird when she started taking off her clothes in front of us?,0.484,Chandler,Monica,False,0.132
+s03_e12_c15_u001,Ross,"Sure, is she married?",0.363,Joey,Monica,False,0.136,"Oh, no, no, no, no! I mean, I'm sorry, but no, it is not okay! This is my sister! This is my sister who just went out with someone and now she's going out with someone else! That is not okay!",0.798,Other,Monica,False,0.165
+s03_e12_c15_u001,Ross,Oh.,0.679,Joey,Monica,False,0.14,Ohhhh...,0.777,Other,Monica,False,0.146
+s03_e12_c15_u001,Ross,"Noo, I y'know I don't see why she has to play with you, that's all. I mean doesn't she have any y'know other stripper moms friends of her own?",0.531,Chandler,Monica,False,0.144,"No, I just...",0.622,Joey,Monica,False,0.153
+s03_e12_c15_u001,Ross,"I'm not jealous. All right this is about, umm, people feeling certain things y'know about strippers. And y'know, and um, I...",0.245,Joey,Monica,False,0.159,Oh my God!,0.469,Chandler,Monica,False,0.138
+s03_e12_c15_u001,Ross,"Ugh. Wait, wait, wait.",0.777,Chandler,Monica,False,0.151,"Yeah, but you know what I mean.",0.593,Chandler,Monica,False,0.148
+s03_e15_c04_u001,Ross,"Oh, hi.",0.798,Other,Monica,False,0.088,How was your night?,0.453,Chandler,Monica,False,0.137
+s03_e15_c04_u001,Ross,"Well, there was a disaster in shipping and I've got to get this order in. Honey, I'm so sorry, but it looks like I'm gonna be here all night.",0.777,Monica,Monica,False,0.155,"Well, I just got off the phone with Emily, and she said that Person D is back in town for a few days. So I was thinking if you wanted to grab dinner tonight?",0.743,Chandler,Monica,False,0.148
+s03_e15_c04_u001,Ross,"No-no-no, no, honey please, I've got, I've just have so much to deal with.",0.852,Monica,Monica,False,0.148,"No, no, no, no, no, you have to work tomorrow.",0.593,Chandler,Monica,False,0.139
+s03_e16_c02_u001,Ross,Nobody.,0.438,Chandler,Monica,False,0.138,"Oh, Person D.",0.593,Other,Monica,False,0.146
+s03_e16_c02_u001,Ross,"Umm, honey, look he just came over to....",0.852,Chandler,Monica,False,0.15,"Yeah, I was just leaving him a message.",0.637,Chandler,Monica,False,0.148
+s03_e16_c06_u001,Ross,"Eh, I'm just so sorry I put you through it. And, I y'know, I don't want to get back together over a machine.",0.378,Chandler,Monica,False,0.162,What?,0.577,Chandler,Monica,False,0.124
+s03_e16_c06_u001,Ross,"So, I love you.",0.378,Chandler,Monica,False,0.148,Hey!,0.307,Joey,Monica,False,0.127
+s03_e16_c06_u001,Ross,"And y'know what, I'm gonna, I'm gonna go to bed now, but ah, on my way to work tomorrow morning, I'm gonna stop by around 8:30.",0.706,Monica,Monica,False,0.144,Y'know what? Why don't we just start over?,0.593,Chandler,Monica,False,0.145
+s03_e16_c06_u001,Ross,Bye.,0.5,Chandler,Monica,False,0.144,"Y'know, if you want me to take the machine.",0.378,Chandler,Monica,False,0.137
+s03_e16_c06_u001,Ross,"Hi. Ohhh, you got my message.",0.818,Other,Monica,False,0.135,"I know, I'm sorry, it was a close game!",0.651,Chandler,Monica,False,0.151
+s03_e16_c06_u001,Ross,So what do you say? Can I be your girlfriend again?,0.378,Chandler,Monica,False,0.155,"I'm sorry, what?",0.562,Joey,Monica,False,0.14
+s03_e19_c06_u001,Ross,Hi!,0.818,Joey,Monica,False,0.127,Hey!,0.307,Joey,Monica,False,0.127
+s03_e19_c06_u001,Ross,"Yeah. Ahh, here's a box of your stuff.",0.5,Chandler,Monica,False,0.138,"Yeah, well I was wondering if you're free tonight because I-I got some tickets to this off Broadway thing.",0.407,Chandler,Monica,False,0.162
+s03_e19_c06_u001,Ross,"Oh, y'know, it's just like hats, and a shirt, and CD's, just sort of stuff that you've left here.",0.622,Chandler,Monica,False,0.151,"Well, I figured it would be easier for you if you didn't have to keep going back and forth between the apartment and the hospital all the time. So, uh, I hope this is okay with you.",0.469,Monica,Monica,False,0.155
+s03_e19_c06_u001,Ross,"No. Person B, it, it just seems that y'know it's time we-we y'know, move on. I mean, I mean don't' you think?",0.867,Joey,Monica,False,0.149,No!,0.562,Joey,Monica,False,0.139
+s03_e19_c06_u001,Ross,Yeah?,0.562,Joey,Monica,False,0.13,Okay.,0.562,Joey,Monica,False,0.139
+s03_e19_c06_u001,Ross,Good.,0.5,Chandler,Monica,False,0.151,Okay!,0.547,Chandler,Monica,False,0.142
+s03_e19_c06_u001,Ross,"Person B, you got that for free from the museum gift shop.",0.577,Chandler,Monica,False,0.133,"Yes it was, isn't it pretty?",0.469,Chandler,Monica,False,0.148
+s03_e19_c06_u001,Ross,"Okay, all right, give me the mug! I'll keep the mug.",0.5,Chandler,Monica,False,0.153,"Well if this is a gift, then you're an idiot.",0.5,Chandler,Monica,False,0.149
+s03_e19_c06_u001,Ross,You know how much I love that T-shirt! You never even where that T-shirt!,0.531,Chandler,Monica,False,0.137,"Okay, okay, I-I-I-I'll give you everything.",0.562,Joey,Monica,False,0.155
+s03_e19_c06_u001,Ross,"Oh, you are a petty man. You are a petty, petty....",0.407,Chandler,Monica,False,0.173,"Oh no-no-no-no-no, please! You cannot take away my memories.",0.469,Chandler,Monica,False,0.169
+s03_e19_c06_u001,Ross,Petty...,0.469,Chandler,Monica,False,0.138,...person!,0.5,Chandler,Monica,False,0.146
+s03_e19_c06_u001,Ross,Petty...,0.469,Chandler,Monica,False,0.138,You are a very petty man.,0.321,Chandler,Monica,False,0.131
+s03_e19_c06_u001,Ross,Small...,0.5,Joey,Monica,False,0.144,Ok! I'm gonna stop saying it because then I will start crying and then I will start screaming and then I will start throwing things!,0.798,Chandler,Monica,False,0.161
+s03_e19_c06_u001,Ross,You are so just doing this out of spite.,0.5,Chandler,Monica,False,0.148,"Okay, okay! I'll say it. I'm sorry.",0.651,Monica,Monica,False,0.163
+s03_e19_c06_u001,Ross,Huh?,0.5,Joey,Monica,False,0.133,Oh yeah?,0.547,Joey,Monica,False,0.14
+s03_e19_c06_u001,Ross,You have not worn that T-shirt since you were 15!! It doesn't even fit you anymore!,0.321,Chandler,Monica,False,0.149,"Well, you know what?",0.755,Chandler,Monica,False,0.138
+s03_e19_c06_u001,Ross,yeah-yeah-yeah!!,0.469,Joey,Monica,False,0.14,So what about the ring?,0.269,Chandler,Monica,False,0.135
+s03_e21_c08_u001,Ross,Oww!,0.679,Joey,Monica,False,0.146,"It's a little hard to breathe, but it works!",0.335,Chandler,Monica,False,0.143
+s03_e21_c08_u001,Ross,"I'm fine, I'm fine.",0.593,Monica,Monica,False,0.139,"Yeah, I'm sorry, but I-I think I'm gonna have to call in sick tomorrow.",0.679,Other,Monica,False,0.123
+s03_e21_c08_u001,Ross,Yes I am!,0.547,Joey,Monica,False,0.14,"Hey, come here!",0.294,Chandler,Monica,False,0.138
+s03_e21_c08_u001,Ross,"Look, I'm fine. Watch. Look at that. Whoa-whoa!",0.294,Chandler,Monica,False,0.17,Okay.,0.562,Joey,Monica,False,0.139
+s03_e21_c08_u001,Ross,"No. I have got to get ready and go to a dinner at my bosses house. It's a very big deal, there's a lot of people there I have to meet.",0.798,Chandler,Monica,False,0.146,Ohh.,0.731,Other,Monica,False,0.134
+s03_e21_c08_u001,Ross,"Well, I will go to the hospital tomorrow, it'll still be broken then.",0.593,Chandler,Monica,False,0.157,"Ohh, please do not tell me that!",0.798,Chandler,Monica,False,0.156
+s03_e21_c08_u001,Ross,"But y'know, I could use a hand getting ready.",0.531,Chandler,Monica,False,0.136,What?,0.577,Chandler,Monica,False,0.124
+s03_e21_c08_u001,Ross,"Look, either help me or go.",0.202,Chandler,Monica,False,0.131,Oh no!,0.5,Monica,Monica,False,0.144
+s03_e21_c08_u001,Ross,"Okay, but before you go, could you help me first?",0.562,Chandler,Monica,False,0.14,Thank you!,0.547,Chandler,Monica,False,0.128
+s03_e21_c09_u001,Ross,Okay. Let's use this brush.,0.484,Chandler,Monica,False,0.142,Thank you.,0.516,Joey,Monica,False,0.131
+s03_e21_c09_u001,Ross,Yeah.,0.608,Joey,Monica,False,0.133,"Yeah, it's a little hard to get in there, so...",0.5,Chandler,Monica,False,0.145
+s03_e21_c09_u001,Ross,"Careful. Light. Okay, do you know how, just sweep it across the lid. Okay? Just sweep it.",0.438,Chandler,Monica,False,0.161,Okay.,0.562,Joey,Monica,False,0.139
+s03_e21_c09_u001,Ross,Oh-ho!,0.438,Other,Monica,False,0.134,"Okay, good.",0.562,Joey,Monica,False,0.14
+s03_e21_c09_u001,Ross,Hey! That's just poking me in the eye!,0.307,Chandler,Monica,False,0.143,"Okay, okay, okay.",0.562,Joey,Monica,False,0.15
+s03_e21_c09_u001,Ross,"Okay, just sweep it.",0.484,Chandler,Monica,False,0.142,Ohhh!,0.731,Joey,Monica,False,0.138
+s03_e21_c09_u001,Ross,Right.,0.531,Joey,Monica,False,0.141,"Just sweep it, sweep it, sweep it.",0.453,Chandler,Monica,False,0.146
+s03_e21_c09_u001,Ross,"Okay, now make it even, 'cause we don't...",0.407,Chandler,Monica,False,0.161,Ohh!,0.755,Other,Monica,False,0.146
+s03_e21_c09_u001,Ross,"We don't want it-it to be too much, we want it to be subtle.",0.245,Chandler,Monica,False,0.142,We don't have enough time to mop!,0.349,Chandler,Monica,False,0.133
+s03_e21_c09_u001,Ross,"Since when, since when do you think I don't wear enough of this?",0.622,Chandler,Monica,False,0.145,"Oh, no!",0.469,Monica,Monica,False,0.15
+s03_e21_c09_u001,Ross,Blow it.,0.363,Chandler,Monica,False,0.135,"Okay, no!",0.593,Joey,Monica,False,0.143
+s03_e21_c09_u001,Ross,Sophisticated like a hooker?,0.335,Chandler,Monica,False,0.14,"Ohh, no! I am not getting my nose pierced!",0.777,Chandler,Monica,False,0.151
+s03_e25_c05_u001,Ross,Yes!,0.531,Joey,Monica,False,0.137,Oh come on! It would be fun!,0.651,Chandler,Monica,False,0.139
+s03_e25_c05_u001,Ross,Just once!,0.531,Chandler,Monica,False,0.131,Ohhhh!,0.755,Phoebe,Monica,False,0.15
+s03_e25_c05_u001,Ross,"Take it like a man, Person B!",0.182,Chandler,Monica,False,0.14,"Oh come on, just once!",0.665,Chandler,Monica,False,0.146
+s03_e25_c05_u001,Ross,"Oh, come on!",0.651,Chandler,Monica,False,0.143,"Oh my God, look at you!",0.651,Chandler,Monica,False,0.146
+s03_e25_c05_u001,Ross,I'm just making margaritas.,0.423,Chandler,Monica,False,0.133,"Well, if you're not going to be a good boy and just sit down there and drink your water, then yeah, I'm gonna get you drunk!",0.637,Chandler,Monica,False,0.152
+s04_e01_c01_u001,Ross,Whoa! What?! Why?!,0.679,Joey,Monica,False,0.139,Okay!,0.547,Chandler,Monica,False,0.142
+s04_e01_c01_u001,Ross,Here?! Now?!,0.469,Joey,Monica,False,0.139,What?! Why?,0.637,Chandler,Monica,False,0.124
+s04_e01_c01_u001,Ross,"Well, can't you tell her that you are not in the mood?",0.651,Chandler,Monica,False,0.145,Oh my God! She's gonna want you to move in!,0.608,Chandler,Monica,False,0.155
+s04_e01_c01_u001,Ross,Whoa-ho.,0.407,Joey,Monica,False,0.152,"I'm sorry, but what is going on? What's so important that you have to break up with him tonight?",0.593,Chandler,Monica,False,0.155
+s04_e01_c01_u001,Ross,I don't know.,0.547,Chandler,Monica,False,0.133,Because you think I'm gonna feel sorry for you!,0.562,Chandler,Monica,False,0.141
+s04_e05_c12_u001,Ross,Sorry.,0.469,Joey,Monica,False,0.134,"Oh, y'know what? I can do this all night!",0.651,Chandler,Monica,False,0.16
+s04_e05_c12_u001,Ross,Y'know...,0.593,Chandler,Monica,False,0.138,"Yeah, but you still had to give it all back!",0.531,Chandler,Monica,False,0.133
+s04_e21_c06_u001,Ross,Okay.,0.562,Joey,Monica,False,0.139,"Oh, okay.",0.593,Other,Monica,False,0.137
+s04_e21_c06_u001,Ross,Ohhh!!!!,0.755,Phoebe,Monica,False,0.15,Oh my God!,0.469,Chandler,Monica,False,0.138
+s04_e21_c06_u001,Ross,"Oh, look at the little cat! Look at it!",0.593,Chandler,Monica,False,0.146,Y'know what?,0.608,Chandler,Monica,False,0.138
+s04_e21_c14_u001,Ross,"Person B, that girl just spent the entire evening talking to your friends, asking to hear stories about you, looking through Person C's photo albums, I mean you don't do that if you're just in it for two weeks.",0.755,Chandler,Monica,False,0.14,So?,0.5,Chandler,Monica,False,0.135
+s04_e21_c14_u001,Ross,"Yeah, you got like 14 hours until she has to be at the airport, and you're sitting here in the hallway with a 28-year-old cheerleader with a fat lip.",0.469,Chandler,Monica,False,0.133,I mean she obviously likes you!,0.577,Chandler,Monica,False,0.131
+s04_e21_c14_u001,Ross,Yeah.,0.608,Joey,Monica,False,0.133,No!,0.562,Joey,Monica,False,0.139
+s04_e23_c02_u001,Ross,Have fun!,0.294,Chandler,Monica,False,0.124,Yeah.,0.608,Joey,Monica,False,0.133
+s04_e23_c02_u001,Ross,"Oh, I know.",0.679,Monica,Monica,False,0.146,"Oh come on, it's just one night!",0.622,Chandler,Monica,False,0.155
+s04_e23_c02_u001,Ross,What?!,0.679,Joey,Monica,False,0.131,"No, I'm sorry, I can't do that.",0.622,Other,Monica,False,0.121
+s04_e23_c02_u001,Ross,"Yeah, well, I gotta work, I'm sorry.",0.562,Joey,Monica,False,0.138,Okay!,0.547,Chandler,Monica,False,0.142
+s04_e23_c02_u001,Ross,"Because, I can't! Person B, I told you, no. I can't.",0.867,Chandler,Monica,False,0.152,"I cannot take a couple of days off, Person B.",0.407,Chandler,Monica,False,0.136
+s04_e24_c19_u001,Ross,"Hi. Sorry, things aren't working out so well.",0.593,Other,Monica,False,0.134,"Wow, look at you.",0.5,Chandler,Monica,False,0.142
+s04_e24_c19_u001,Ross,"Oh yeah! Of course, I mean, she's gonna get over this, y'know? I mean, so you said my name! Y'know you just said it 'cause you saw me there, if you'd have seen a circus freak, you would've said, ""I take thee circus freak."" Y'know, it didn't mean anything, it's just a mistake. It didn't mean anything. Right?",0.5,Other,Monica,False,0.173,Yeah.,0.608,Joey,Monica,False,0.133
+s04_e24_c19_u001,Ross,Right...,0.593,Joey,Monica,False,0.139,Yeah!,0.562,Joey,Monica,False,0.139
+s05_e01_c08_u001,Ross,Hi!,0.818,Joey,Monica,False,0.127,What?,0.577,Chandler,Monica,False,0.124
+s05_e01_c08_u001,Ross,"Well, I-I-I've been on Standby for a flight home for hours.",0.608,Chandler,Monica,False,0.152,I'm just dropping off some stuff for Emily.,0.378,Chandler,Monica,False,0.128
+s05_e01_c08_u001,Ross,"Ohh, so no sign of Emily huh?",0.622,Chandler,Monica,False,0.143,And I was just waiting for somebody to call me so I could go.,0.622,Chandler,Monica,False,0.142
+s05_e01_c08_u001,Ross,"So umm, what time are you supposed to leave?",0.469,Joey,Monica,False,0.134,Well she-she hasn't told me she's leaving you.,0.679,Chandler,Monica,False,0.141
+s05_e01_c08_u001,Ross,Yeah. I'm sorry.,0.608,Monica,Monica,False,0.143,"Yeah, pretty soon.",0.516,Joey,Monica,False,0.139
+s05_e01_c08_u001,Ross,"No, you're not an idiot, Person B. You're a guy very much in love.",0.531,Chandler,Monica,False,0.153,No!,0.562,Joey,Monica,False,0.139
+s05_e01_c08_u001,Ross,"No, you know what, I think you should go.",0.679,Chandler,Monica,False,0.15,Yeah.,0.608,Joey,Monica,False,0.133
+s05_e01_c08_u001,Ross,"Yeah, I do. I think you should go, by yourself, get some distance, clear your head, I think it'd be really good.",0.593,Chandler,Monica,False,0.167,"Yeah, because I don't need you to be here to tell me how to do my job.",0.798,Chandler,Monica,False,0.148
+s05_e01_c08_u001,Ross,"Oh, come on Person B! I think it would be really good for you!",0.798,Chandler,Monica,False,0.153,"Come on, it'll be so good for you.",0.453,Chandler,Monica,False,0.144
+s05_e01_c08_u001,Ross,Yeah.,0.608,Joey,Monica,False,0.133,"All right, all right, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now, now,",0.651,Joey,Monica,False,0.155
+s05_e01_c08_u001,Ross,Good!,0.5,Chandler,Monica,False,0.138,"All right, now you gotta promise me, you gotta promise me that you will not get back with him, you're-you're-you're gonna get over him, you're gonna go to Paris and you're gonna meet somebody else and you're gonna fall in love with them!",0.731,Monica,Monica,False,0.16
+s05_e01_c08_u001,Ross,Right!,0.547,Joey,Monica,False,0.141,Why not indeed?!,0.321,Chandler,Monica,False,0.145
+s05_e01_c08_u001,Ross,Right!,0.547,Joey,Monica,False,0.141,"Well you know what, if you're gonna go, then I am too!",0.818,Chandler,Monica,False,0.151
+s05_e01_c08_u001,Ross,"Okay, I'll see you back at home, if I ever get a flight out of here.",0.531,Chandler,Monica,False,0.156,No problem.,0.349,Joey,Monica,False,0.137
+s05_e01_c08_u001,Ross,"What? Wait, what?",0.665,Joey,Monica,False,0.137,"What do you mean, ""nah""?",0.245,Chandler,Monica,False,0.138
+s05_e01_c08_u001,Ross,"Well-well, I don't know Person B-really?",0.818,Phoebe,Monica,False,0.152,"Well, because that would be weird.",0.651,Chandler,Monica,False,0.146
+s05_e01_c08_u001,Ross,Uh-huh.,0.562,Joey,Monica,False,0.14,"Oh, no-no-no-no-no, that is not funny.",0.637,Monica,Monica,False,0.163
+s05_e01_c08_u001,Ross,"Oh wow, uh okay, uh maybe. Umm, yes, I can do that!",0.706,Other,Ross,True,0.109,"Oh, well, sure, y'know, if you want me to go with you.",0.798,Chandler,Monica,False,0.163
+s05_e01_c08_u001,Ross,Okay!,0.547,Chandler,Monica,False,0.142,"Wait, I gotta ask though.",0.484,Chandler,Monica,False,0.138
+s05_e01_c08_u001,Ross,All right!,0.516,Chandler,Monica,False,0.141,Oh my god!,0.5,Monica,Monica,False,0.144
+s05_e01_c08_u001,Ross,"Oh, okay, we're going. Yeah.",0.547,Other,Monica,False,0.159,No! No-no-no-no-no!,0.562,Joey,Monica,False,0.159
+s05_e01_c08_u001,Ross,"Oh, wait-wait-wait...",0.637,Other,Monica,False,0.141,"Oh, I can get that for you.",0.5,Monica,Monica,False,0.134
+s05_e01_c08_u001,Ross,Okay. Wait! Wait!,0.622,Joey,Monica,False,0.16,No! No! No!,0.469,Joey,Monica,False,0.159
+s05_e05_c06_u001,Ross,"Okay, what's up?",0.5,Joey,Monica,False,0.137,Oh my God! Are we pregnant?!,0.593,Chandler,Monica,False,0.139
+s05_e05_c06_u001,Ross,"Yeah, I told you to give Emily whatever she wants.",0.593,Chandler,Monica,False,0.14,Yeah.,0.608,Joey,Monica,False,0.133
+s05_e05_c06_u001,Ross,Yeah?,0.562,Joey,Monica,False,0.13,"Oh my God, please don't tell me she wants you back.",0.719,Chandler,Monica,False,0.144
+s05_e05_c06_u001,Ross,"That's crazy! You can't do that! What are you going to tell her? Oh God. Ohh, you already agreed to this, haven't you?",0.777,Monica,Monica,False,0.166,What?,0.577,Chandler,Monica,False,0.124
+s05_e05_c06_u001,Ross,"Ohh! Lucky me! Oh my God! That is good news, Person B! I think that's the best news I've heard since Le Poo died!",0.755,Monica,Monica,False,0.16,Yeah.,0.608,Joey,Monica,False,0.133
+s05_e05_c06_u001,Ross,"Oh yeah, really? Is it Person B? Yeah? Okay, well let me make this a just a little bit easier for you.",0.706,Other,Ross,True,0.15,Umm...,0.651,Joey,Monica,False,0.131
+s05_e05_c06_u001,Ross,Storming out!,0.469,Chandler,Monica,False,0.127,Ohhh!,0.731,Joey,Monica,False,0.138
+s05_e05_c06_u001,Ross,"Yeah, well that's how mad I am!!",0.5,Chandler,Monica,False,0.148,"I know, but if I can't live here anymore, I don't wanna be around anymore.",0.469,Chandler,Monica,False,0.146
+s05_e21_c04_u001,Ross,Hey.,0.281,Joey,Monica,False,0.124,"Oh, hi!",0.852,Other,Monica,False,0.088
+s05_e21_c04_u001,Ross,"Oh, wow! Congratulations, that's quite a waste of time.",0.637,Chandler,Monica,False,0.159,I'm so proud of you!,0.378,Chandler,Monica,False,0.138
+s06_e05_c04_u001,Ross,"Well sure, if you say you're gonna take care of everything I have no reason to doubt you. Give me those forms! All right, now I'm gonna do this my way and I don't want to hear a peep out of you!",0.593,Joey,Monica,False,0.152,"That's so great, thank you.",0.593,Chandler,Monica,False,0.14
+s06_e05_c04_u001,Ross,Op! You're peeping!,0.484,Chandler,Monica,False,0.136,But nothing!,0.547,Chandler,Monica,False,0.131
+s06_e05_c04_u001,Ross,"I don't wanna hear ""Three failed marriages!""",0.321,Chandler,Monica,False,0.133,"Well, I didn't believe you!",0.719,Chandler,Monica,False,0.133
+s06_e05_c04_u001,Ross,"Well, y'know what? Thanks to you I'm half way there! Ugh! Oh! I am so mad! Person B, I don't think I have ever been this angry!",0.94,Monica,Monica,False,0.17,"Oh yeah, ohh yeah, well I've been married three times too!",0.693,Chandler,Monica,False,0.152
+s06_e05_c04_u001,Ross,Ugh!,0.798,Chandler,Monica,False,0.146,"Honey, that was not a break!",0.755,Chandler,Monica,False,0.146
+s06_e05_c10_u001,Ross,"Well, you ripped the paper out of the court reporter's machine!!",0.577,Chandler,Monica,False,0.141,"Well, he was just gonna let you go!",0.743,Chandler,Monica,False,0.144
+s06_e13_c08_u001,Ross,Hi!,0.818,Joey,Monica,False,0.127,Hey!,0.307,Joey,Monica,False,0.127
+s06_e13_c08_u001,Ross,Well yeah...,0.665,Joey,Monica,False,0.137,No!,0.562,Joey,Monica,False,0.139
+s06_e13_c08_u001,Ross,Really?!,0.622,Joey,Monica,False,0.13,Really?,0.593,Joey,Monica,False,0.145
+s06_e13_c08_u001,Ross,Oh so-so not really never.,0.608,Joey,Monica,False,0.153,Wow!,0.577,Joey,Monica,False,0.139
+s07_e06_c08_u001,Ross,"Ohh, wait a minute, we haven't pre...",0.835,Joey,Monica,False,0.156,"Oh, I'm sorry, what?",0.731,Other,Monica,False,0.111
+s07_e06_c08_u001,Ross,"Okay! Okay! Umm, Person D's Dictionary defines marriage as... Okay!! Forget that! That sucks!! Okay, never mind! Forget it! Umm, umm, okay, uh... I met, I-I met, I met Person C when we were just a couple of six year olds and I became friends with Person E when he was 25, although he seemed like a six year old.",0.593,Other,Ross,True,0.171,I-I have not prepared anything.,0.469,Chandler,Monica,False,0.134
+s07_e14_c09_u001,Ross,"Well, I feel fine, but I think you're bumming out the rest of the kids.",0.5,Chandler,Monica,False,0.149,"Oh, great!",0.531,Monica,Monica,False,0.147
+s07_e14_c09_u001,Ross,Okay! Y'know what? I realized it was stupid to get upset about not having a husband and kids. All I really needed was a plan. See I wanna have three kids...,0.679,Chandler,Monica,False,0.151,They're all sad because their mom is in the hospital and they can't come to my party.,0.202,Chandler,Monica,False,0.145
+s07_e16_c05_u001,Ross,Uh-oh.,0.407,Chandler,Monica,False,0.143,"Oh, that's right! You are so mad at me because I told your girlfriend about that thing you did in college!",0.531,Chandler,Monica,False,0.153
+s07_e16_c05_u001,Ross,Oh yeah? Did he pull the old...,0.562,Chandler,Monica,False,0.143,Oh no.,0.531,Joey,Monica,False,0.14
+s07_e16_c05_u001,Ross,Oh that.,0.651,Monica,Monica,False,0.146,Oh my God!,0.469,Chandler,Monica,False,0.138
+s07_e16_c05_u001,Ross,"Oh, come on! Saran Wrap on the toilet seat, you don't think that's just a little funny?!",0.731,Chandler,Monica,False,0.143,"Well, maybe you should have thought about that before you had a kid!",0.706,Chandler,Monica,False,0.145
+s07_e16_c05_u001,Ross,Yes.,0.531,Joey,Monica,False,0.134,"No, no, no, no, there were lots of things we did together.",0.593,Chandler,Monica,False,0.151
+s07_e16_c10_u001,Ross,I'm just visiting my good friend Carol.,0.269,Chandler,Monica,False,0.131,"Well, I'm sorry that I'm here but I have to go to the bank.",0.731,Chandler,Monica,False,0.123
+s07_e16_c10_u001,Ross,Yeah!,0.562,Joey,Monica,False,0.139,"Yes, what about it?",0.469,Joey,Monica,False,0.131
+s07_e16_c10_u001,Ross,Carol...Person D?,0.484,Joey,Monica,False,0.118,Person D.,0.531,Chandler,Monica,False,0.128
+s07_e16_c10_u001,Ross,What line?,0.453,Chandler,Monica,False,0.131,That was not a line.,0.423,Chandler,Monica,False,0.143
+s07_e16_c10_u001,Ross,"All right, I'm sorry. I'm sorry I didn't tell you but you were so mad already!",0.731,Chandler,Monica,False,0.162,"Oh, what a guy.",0.608,Chandler,Monica,False,0.146
+s07_e16_c10_u001,Ross,"That was you?! We heard about you in Junior High! Did you really just shake your fist in the air and shout, ""I will be revenged?!""",0.245,Chandler,Monica,False,0.14,Oh my God!,0.469,Chandler,Monica,False,0.138
+s07_e16_c10_u001,Ross,"Fine. Fine, but I'll have you know that once I taught him that stuff he called me Fun Aunt Person A. And I loved being Fun Aunt Person A but I'll go back to being Boring and Uncomfortable Aunt Person A if that's what you want!",0.407,Chandler,Monica,False,0.156,Fine.,0.516,Chandler,Monica,False,0.136
+s07_e16_c10_u001,Ross,"Look he doesn't have any brothers or sisters, somebody's gonna have to teach him this stuff! And I haven't taught him anything that a normal 6-year-old doesn't know anyway!",0.182,Chandler,Monica,False,0.146,"Oh no, oh no, no-no-no-no-no, you didn't hear any of this okay? Because I'm telling you it did not happen.",0.679,Chandler,Monica,False,0.159
+s07_e16_c12_u001,Ross,Hey!,0.307,Joey,Monica,False,0.127,Oh my God!,0.469,Chandler,Monica,False,0.138
+s07_e16_c12_u001,Ross,"Ohhh! Well of course I will watch him! We have fun, don't we Person D?",0.881,Chandler,Monica,False,0.165,"Oh no-no-no-no-no-no-no-no-no-no, I cannot do that. I just told him no.",0.852,Chandler,Monica,False,0.162
+s07_e16_c12_u001,Ross,"I can't let him go out that way, he's got a meeting. You've got something here on your back.",0.182,Chandler,Monica,False,0.153,I cannot go through with this.,0.378,Chandler,Monica,False,0.15
+s07_e16_c12_u001,Ross,Oh I...,0.706,Other,Monica,False,0.146,"Well, y'know what? Maybe we didn't.",0.818,Chandler,Monica,False,0.153
+s07_e16_c12_u001,Ross,No you guys...,0.622,Joey,Monica,False,0.134,What?,0.577,Chandler,Monica,False,0.124
+s07_e16_c12_u001,Ross,EHHHHHHHHHHH!!!!!!! My God!!!!!!!!!!! Oh my God!!!!!!!,0.706,Phoebe,Ross,True,0.173,Not funny.,0.423,Chandler,Monica,False,0.125
+s07_e22_c15_u001,Ross,Well maybe he saw your hand slip briefly from the ten and two o'clock position.,0.593,Chandler,Monica,False,0.145,He wants you to stop doing that!,0.469,Chandler,Monica,False,0.146
+s07_e22_c15_u001,Ross,It's a different guy!,0.378,Chandler,Monica,False,0.131,"Oh, he is not a sergeant. He's a doctor.",0.5,Chandler,Monica,False,0.152
+s08_e03_c06_u001,Ross,"Hi. Umm, I think there's something that we really need to talk about.",0.693,Other,Monica,False,0.136,"So, how'd it go with Person D?",0.453,Chandler,Monica,False,0.131
+s08_e03_c06_u001,Ross,You do?,0.484,Chandler,Monica,False,0.133,Yeah.,0.608,Joey,Monica,False,0.133
+s08_e03_c06_u001,Ross,Okay.,0.562,Joey,Monica,False,0.139,"Oh-oh, okay.",0.577,Other,Monica,False,0.129
+s08_e03_c06_u001,Ross,What?,0.577,Chandler,Monica,False,0.124,No.,0.516,Joey,Monica,False,0.129
+s08_e03_c06_u001,Ross,Seriously. What?!,0.622,Joey,Monica,False,0.141,Oh my God!,0.469,Chandler,Monica,False,0.138
+s08_e03_c06_u001,Ross,"Okay, y'know what? Can I, can I talk now?",0.731,Joey,Monica,False,0.159,Oh my God!,0.469,Chandler,Monica,False,0.138
+s08_e03_c06_u001,Ross,"I'm pregnant. Person B? Person B? Okay, whenever you're ready. And you're the father by the way-but you got that...",0.349,Ross,Ross,True,0.196,"Well, uh, y'know how I said that I didn't love you anymore?",0.693,Chandler,Monica,False,0.139
+s08_e04_c06_u001,Ross,Oh Person B!,0.665,Phoebe,Monica,False,0.15,"Oh my God, you're still at work!",0.665,Chandler,Monica,False,0.15
+s08_e04_c06_u001,Ross,Thank God you're here! You have to help me! Were you just talking to yourself?,0.516,Chandler,Monica,False,0.146,Hey.,0.281,Joey,Monica,False,0.124
+s08_e04_c07_u001,Ross,I wanna see it.,0.363,Chandler,Monica,False,0.138,"No-no-no, I don't want her to destroy it!",0.321,Chandler,Monica,False,0.148
+s08_e04_c07_u001,Ross,"Clearly you don't want people to see this tape. Now I don't want people to see this tape either, but you so badly don't people to see it makes me want to see it. You see?",0.245,Monica,Monica,False,0.158,"Oh please, come on!",0.731,Monica,Monica,False,0.15
+s08_e04_c07_u001,Ross,"Ahh, I don't believe you. I think you don't want them to see you begging me.",0.593,Chandler,Monica,False,0.157,Oh my God!,0.469,Chandler,Monica,False,0.138
+s08_e04_c07_u001,Ross,"Ah, a little preview!",0.407,Chandler,Monica,False,0.131,No!,0.562,Joey,Monica,False,0.139
+s08_e14_c07_u001,Ross,Oh you went to the movies by yourself?,0.593,Chandler,Monica,False,0.136,Really? So what did you get?,0.577,Joey,Monica,False,0.129
+s08_e14_c07_u001,Ross,"Oh, I gotta go back in there.",0.531,Chandler,Monica,False,0.152,"Ah, I see!",0.469,Chandler,Monica,False,0.138
+s08_e14_c07_u001,Ross,"No, everything's fine. I just gotta go back...",0.5,Chandler,Monica,False,0.142,Well it just doesn't seem like he wants to kiss me.,0.788,Chandler,Monica,False,0.145
+s08_e14_c07_u001,Ross,I-I forgot my underwear.,0.321,Monica,Monica,False,0.137,"Okay, so, I was in the bathroom and I saw a girl with her head down the toilet.",0.5,Chandler,Monica,False,0.159
+s08_e18_c04_u001,Ross,What? I'm not you. This may be the only wedding I ever have. I want it to be amazing.,0.182,Chandler,Monica,False,0.157,I am making a list of every time he has ever lied to me.,0.593,Chandler,Monica,False,0.13
+s08_e18_c04_u001,Ross,"Okay, Person B, it has to be realistic.",0.693,Chandler,Monica,False,0.147,Yeah!,0.562,Joey,Monica,False,0.139
+s08_e22_c07_u001,Ross,Can I ask you something?,0.5,Chandler,Monica,False,0.135,What do you say we get married?,0.349,Chandler,Monica,False,0.148
+s08_e22_c07_u001,Ross,When Person D was pregnant with Person E...,0.484,Chandler,Monica,False,0.136,"Is there like, a special code for this stuff? Because I have no idea what the hell is going on!",0.321,Chandler,Monica,False,0.158
+s08_e22_c07_u001,Ross,...were you this irritating?,0.484,Chandler,Monica,False,0.131,Do you think she got fat?,0.438,Chandler,Monica,False,0.128
+s08_e22_c07_u001,Ross,Excuse me?!,0.593,Joey,Monica,False,0.115,"Yeah, why?",0.562,Joey,Monica,False,0.127
+s08_e22_c07_u001,Ross,Well then you just must have a natural talent for it.,0.531,Chandler,Monica,False,0.148,Really?,0.593,Joey,Monica,False,0.145
+s08_e22_c07_u001,Ross,"Okay. Seriously, breathe louder Person B! That's great!",0.665,Chandler,Monica,False,0.156,Fine.,0.516,Chandler,Monica,False,0.136
+s09_e05_c12_u000,Ross,"She spit up. Person E! She spi...Person E! Look alive, Person E! Thank you.",0.378,Joey,Monica,False,0.175,She just spit up all over my shirt.,0.438,Chandler,Monica,False,0.131
+s09_e05_c12_u000,Ross,"Oh, ooh, everything looks delicious. What should I ha-ave? What should I have?",0.531,Joey,Monica,False,0.169,So.,0.5,Joey,Monica,False,0.137
+s09_e07_c04_u000,Ross,"I just finished getting Phoebe all dressed to meet Person D's parents. She's so nervous, it's so sweet!",0.777,Chandler,Monica,False,0.149,"Oh, I'm so sorry, what-what-what happened to your head?",0.693,Other,Monica,False,0.137
+s09_e07_c04_u000,Ross,You WHAT? And I missed it? Because I was giving a makeover to that stupid hippie?,0.755,Chandler,Monica,False,0.149,Oh my God.,0.5,Chandler,Monica,False,0.138
+s09_e07_c04_u000,Ross,"Well... well, what did you do to make her laugh?",0.679,Chandler,Monica,False,0.133,"Oh my God, you are so full of crap.",0.577,Chandler,Monica,False,0.139
+s09_e07_c04_u000,Ross,You WHAT? You sang... to our baby daughter... a song about a guy who likes to have sex with women with giant asses?,0.378,Chandler,Monica,False,0.153,"Oh my God, [Other Person] that is so funny.",0.755,Chandler,Monica,False,0.146
+s09_e07_c04_u000,Ross,owwwww...,0.731,Monica,Monica,False,0.137,Oh my God!,0.469,Chandler,Monica,False,0.138
+s09_e07_c09_u000,Ross,"Oh you missed it. She was laughing. Oh it was amazing. It was amazing. It was the most beautiful, beautiful sound that...",0.731,Monica,Monica,False,0.173,What?,0.577,Chandler,Monica,False,0.124
+s09_e07_c09_u000,Ross,"Oh! You know, I just... couple of things I tried ... I just sang a little doo... Person D...",0.679,Phoebe,Ross,True,0.184,"Well, y'know, I said I liked big butts.",0.719,Chandler,Monica,False,0.145
+s09_e07_c09_u000,Ross,Nothing else worked. That girl is all about the ass...,0.223,Chandler,Monica,False,0.148,Noooo.,0.608,Joey,Monica,False,0.146
+s09_e07_c13_u000,Ross,So fellas.,0.438,Joey,Monica,False,0.119,"Oh my God, that's so gross!",0.665,Chandler,Monica,False,0.134
+s09_e07_c13_u000,Ross,fellas.,0.269,Chandler,Monica,False,0.126,I'm sorry I missed you at the game tonight.,0.294,Chandler,Monica,False,0.139
+s09_e07_c13_u000,Ross,has your girlfriend got the butt?,0.269,Chandler,Monica,False,0.131,Well I have a question for you guys.,0.651,Chandler,Monica,False,0.138
+s09_e07_c13_u000,Ross,So shake it!,0.349,Joey,Monica,False,0.142,"Ohh, so it's just me and you!",0.706,Chandler,Monica,False,0.156
+s09_e07_c13_u000,Ross,Shake it!,0.321,Chandler,Monica,False,0.136,"Y'know what? Let's all just go home and get some sleep, okay?",0.608,Chandler,Monica,False,0.159
+s09_e07_c13_u000,Ross,Shake that nasty butt...,0.321,Chandler,Monica,False,0.136,"Come on, show it to me. Show it to me.",0.469,Chandler,Monica,False,0.143
+s09_e07_c13_u000,Ross,"One more time from the top... I like big butts and I cannot lie, you other br...",0.133,Chandler,Monica,False,0.172,"Okay, you wanna see what I can do?",0.321,Chandler,Monica,False,0.148
+s09_e08_c01_u000,Ross,Um look I was thinking.. If its ok with Person C I would like to invite Person D to Thanksgiving.,0.438,Chandler,Monica,False,0.159,Yeah.,0.608,Joey,Monica,False,0.133
+s09_e08_c01_u000,Ross,"Look I know she's a little tough to take. She has no where else to go, and she's my sister. Alright, she's Person E's aunt. And I would like them to bond.",0.119,Monica,Monica,False,0.15,What?,0.577,Chandler,Monica,False,0.124
+s09_e08_c01_u000,Ross,"Person B, you know what? She may need one..We're just going to have to make our peace with that! Person C and Person F's apartment.",0.755,Chandler,Monica,False,0.161,"Oh, come on Person B, that wouldn't happen.",0.719,Chandler,Monica,False,0.139
+s09_e08_c01_u000,Ross,Hi.,0.651,Joey,Monica,False,0.138,I think they're still at the museum.,0.321,Chandler,Monica,False,0.143
+s09_e22_c02_u000,Ross,Hi.,0.651,Joey,Monica,False,0.138,What?!,0.679,Joey,Monica,False,0.131
+s10_e04_c02_u000,Ross,"Oh no, it's still nap time. But she'll be up soon.",0.469,Chandler,Monica,False,0.151,Noooo. I guess it's up to us to get him ready for his big day.,0.469,Chandler,Monica,False,0.151
+s10_e04_c02_u000,Ross,I said it's still nap time.,0.392,Chandler,Monica,False,0.143,"Umm, she's taking a shower.",0.562,Chandler,Monica,False,0.133
+s10_e04_c03_u000,Ross,"Person B, um, don't forget to get a shot of Person D's cake. It's in a box in the fridge.",0.5,Chandler,Monica,False,0.15,Oh my God! I can't believe it! I got a job!,0.818,Chandler,Monica,False,0.16
+s10_e04_c03_u000,Ross,"Oh, you're gonna love this cake. I got it from a bakery in New Jersey, Person E's.",0.407,Chandler,Monica,False,0.155,"Oh, I think we need more candles.",0.5,Chandler,Monica,False,0.139
+s10_e04_c03_u000,Ross,"No, no, this is not what I ordered. Ok? I went all the way to New Jersey so that I could have the perfect cake for my daughter's birthday and I need a bunny cake, right now!",0.651,Joey,Monica,False,0.146,"Oh my God, you guys!",0.719,Monica,Monica,False,0.15
+s10_e04_c03_u000,Ross,"Oh! Believe you me! I am going to bring this cake back, I don't even want it in my home... Person D, don't touch it!!",0.818,Chandler,Monica,False,0.156,"Person B, we don't have time for this. Just tell them we want the bunny cake.",0.469,Chandler,Monica,False,0.139
+s10_e04_c03_u000,Ross,OOH! God! Sorry!,0.766,Other,Monica,False,0.139,What?,0.577,Chandler,Monica,False,0.124
+s10_e04_c03_u000,Ross,Emma's awake.,0.378,Chandler,Monica,False,0.133,"Oh, it was not my fault!",0.731,Chandler,Monica,False,0.149
+s10_e04_c03_u000,Ross,I can't believe this. This is her first birthday. She's awake. We're not even there. Everybody left. We still have this stupid obscene cake.,0.407,Chandler,Monica,False,0.146,"Oh my god, she's so beautiful.",0.637,Chandler,Monica,False,0.137
+s10_e04_c03_u000,Ross,"Oh, why do you even bother? I already ruined her first birthday... And do you know how important these early experiences are Person B? Very! According to the back cover of that book that you gave me.",0.349,Monica,Monica,False,0.163,Ohh! Thank you. That would be great!,0.818,Other,Monica,False,0.132
+s10_e04_c03_u000,Ross,"I guess... Oh, I just had such an idea of what this day would be like, you know? Person D laughing and everybody gathered around her cake singing ""Happy Birthday"". Then we would all go into... HEY GET OUT OF THE ROAD YOU STUPID STUDENT DRIVER!!! They have to learn!",0.731,Other,Monica,False,0.163,"Okay, but if she doesn't, do you think she'll ever forgive me?",0.407,Chandler,Monica,False,0.148
+s10_e04_c03_u000,Ross,What?,0.577,Chandler,Monica,False,0.124,What?!,0.679,Joey,Monica,False,0.131
+s10_e04_c03_u000,Ross,Oh my God! Look what... you made it into a bunny. How did you do that?,0.516,Chandler,Monica,False,0.151,Yeah it is bad! It's very bad!,0.593,Chandler,Monica,False,0.15
+s10_e04_c03_u000,Ross,"Well, I'm very impressed.",0.531,Chandler,Monica,False,0.139,"And then, Person E stuck his head in there!",0.407,Chandler,Monica,False,0.136
+s10_e04_c03_u000,Ross,"NO, no science camp!",0.407,Chandler,Monica,False,0.133,What?,0.577,Chandler,Monica,False,0.124
+s10_e04_c03_u000,Ross,"Oh!... Oh and Person D, look at your stuffed animals lined up so neatly!",0.777,Chandler,Monica,False,0.159,What?!,0.679,Joey,Monica,False,0.131
+s10_e04_c04_u000,Ross,Yeah.,0.608,Joey,Monica,False,0.133,Yes.,0.531,Joey,Monica,False,0.134
+s10_e04_c04_u000,Ross,"Okay. Hi Person D. Well, your first birthday is over, and it was really...",0.827,Joey,Monica,False,0.156,Ohh!,0.755,Other,Monica,False,0.146
+s10_e09_c02_u000,Ross,Hi!,0.818,Joey,Monica,False,0.127,Hi!,0.818,Joey,Monica,False,0.127
+s10_e09_c02_u000,Ross,Oh!,0.679,Joey,Monica,False,0.143,"Oh, that's so sweet!",0.665,Chandler,Monica,False,0.14
+s10_e09_c02_u000,Ross,"Well, it's a little low... pick up a little... a little bit more... a little bit more... There you go! Now throw it away!",0.531,Chandler,Monica,False,0.162,It's so-so.,0.378,Chandler,Monica,False,0.133
+s10_e09_c02_u000,Ross,"Person B, please, trust me. I buy 30 fashion magazines a month. Now, I don't know who's running for president or who that... NATO guy is, but I do know that you have to get as far away as you can from that hat.",0.798,Chandler,Monica,False,0.148,No it doesn't! It makes your butt look big!,0.593,Chandler,Monica,False,0.148
+s10_e09_c05_u000,Ross,"Person B, look, I know that some of this stuff is out there, but I mean, come on, look at this, look at this sweater! . I mean, this is just beautiful!",0.893,Chandler,Monica,False,0.155,"Ok, ok.",0.562,Joey,Monica,False,0.143
+s10_e09_c05_u000,Ross,"Yeah, down from seven hundred, you are saving like two hundred bucks!",0.5,Chandler,Monica,False,0.148,Yeah.,0.608,Joey,Monica,False,0.133
+s10_e09_c05_u000,Ross,"No, no, no, no! Person B, wait! Come on! You know, there's other stuff. Here's a nice shirt, look at these nice pants...",0.835,Joey,Monica,False,0.163,"Oh, come on!",0.651,Chandler,Monica,False,0.143
+s10_e09_c05_u000,Ross,"Yes, they will! You know what you should do? Just go take a walk, all right? I know your size and I'm... I'm gonna pick up some really good stuff for you.",0.349,Joey,Monica,False,0.146,"Ohhh, y'know what? Just take 'em all. It'll be easier if you just get dressed and leave.",0.777,Chandler,Monica,False,0.157
+s10_e09_c05_u000,Ross,"Yes! And I know what looks sexy on guys. Please, just wear what I suggest, and she's gonna go nuts for you.",0.593,Chandler,Monica,False,0.148,Yeah!,0.562,Joey,Monica,False,0.139
+s10_e09_c05_u000,Ross,Why do men keep talking to me like this?,0.593,Chandler,Monica,False,0.133,Yep.,0.438,Joey,Monica,False,0.14
+s10_e10_c05_u000,Ross,"C'mon Daddy, listen to me! All of my life, everyone has always told me, 'You're a shoe! You're a shoe, you're a shoe, you're a shoe!'. And today I just stopped and I said, 'What if I don't wanna be a shoe? What if I wanna be a- a purse, y'know? Or a- or a hat! No, I don't want you to buy me a hat, I'm saying that I am a ha- It's a metaphor, Daddy!",0.679,Joey,Monica,False,0.173,"Well, I wouldn't be leaving this place. I would be living here.",0.562,Chandler,Monica,False,0.145
+s10_e10_c05_u000,Ross,Well maybe I'll just stay here with Person C.,0.731,Chandler,Monica,False,0.143,Well it's a good thing you're not gonna be around to see it!,0.5,Chandler,Monica,False,0.142
+s10_e10_c05_u000,Ross,Space cowboy!,0.269,Chandler,Monica,False,0.141,Oh yeah! Yeah!,0.531,Other,Monica,False,0.148
+s10_e10_c05_u000,Ross,Ow...Oh Gosh!,0.798,Monica,Monica,False,0.146,"Person E, Person F was a space cowboy!",0.245,Chandler,Monica,False,0.149
+s10_e12_c05_u000,Ross,What d'you want?,0.438,Chandler,Monica,False,0.138,Thank you.,0.516,Joey,Monica,False,0.131
+s10_e12_c05_u000,Ross,"Oh, Person B, c'mon, please! Don't make this harder than it already is!",0.835,Chandler,Monica,False,0.178,"Well, actually...",0.706,Joey,Monica,False,0.153
+s10_e12_c05_u000,Ross,"Well, Person D said that it's really important to him too!",0.719,Chandler,Monica,False,0.155,You?!,0.531,Joey,Monica,False,0.134
+s10_e12_c05_u000,Ross,"Oh, you are the lesser of two evils!",0.562,Chandler,Monica,False,0.143,"Huh, you know what? That actually sounds pretty good.",0.593,Chandler,Monica,False,0.153
+s10_e13_c04_u000,Ross,Ok.,0.562,Chandler,Monica,False,0.14,"Ow, that hurt!",0.651,Monica,Monica,False,0.137
+s10_e15_c01_u000,Ross,The job is in Paris. FADE OUT.,0.148,Chandler,Monica,False,0.152,"I mean, he just pulled this thing out of his pocket and gave it to me. And-and I took it!",0.731,Chandler,Monica,False,0.145
+s10_e15_c01_u000,Ross,"Oh, God! Please, somebody say something.",0.693,Chandler,Monica,False,0.153,"I'm sorry, you're going to Paris?",0.469,Chandler,Monica,False,0.134
+s10_e15_c01_u000,Ross,Thank you! Thank you!,0.562,Other,Monica,False,0.12,Really?,0.593,Joey,Monica,False,0.145
+s10_e15_c01_u000,Ross,I think it is.,0.469,Chandler,Monica,False,0.135,"Oh yeah. I mean, I don't think there's ever gonna be another guy for me.",0.818,Chandler,Monica,False,0.149
+s10_e15_c12_u000,Ross,You are never going to believe what happened to me today.,0.593,Chandler,Monica,False,0.139,"Oh, we're so sorry that you got stuck in traffic, but uh, I kinda have a guy coming over any second and umm, I think it would be really weird if he caught me with my other guy!",0.679,Other,Monica,False,0.145
+s10_e15_c12_u000,Ross,Person D called again and they offered me more money.,0.622,Chandler,Monica,False,0.136,"Well, you know how I was looking for a job?",0.818,Chandler,Monica,False,0.144
+s10_e15_c12_u000,Ross,Yeah. It was the weirdest thing. Person E called me and he said we'll do everything we can to get you back. And that I should thank some Person F... I don't even know what department that guy's in.,0.593,Joey,Monica,False,0.146,"Yes, so I'm leaving tomorrow.",0.5,Chandler,Monica,False,0.148
+s10_e15_c12_u000,Ross,"Well, I took it.",0.679,Chandler,Monica,False,0.131,I told them no.,0.469,Chandler,Monica,False,0.135
+s10_e15_c12_u000,Ross,"Ye-ah. Yeah! You know, the money's great. It's certainly the easier choice...",0.469,Joey,Monica,False,0.155,"Well, I was...",0.766,Chandler,Monica,False,0.142
+s10_e15_c12_u000,Ross,"Yeah, you know, was I looking forward to going to Paris? Sure. You know, was I excited about working in the fashion capital of the world? Ooh, absolutely... Oh...! Yeah, but you know, this is... it's fine. I'm fine going back to a job where I've pretty much gotten everything out of that I possibly can...",0.818,Other,Monica,False,0.176,"Right! I mean, I won't have to worry about a thing.",0.693,Chandler,Monica,False,0.153
+s10_e15_c12_u000,Ross,"Well yeah, but I mean, it was good scared though, you know? Like when I-moved-to-New-York scared. Or uhm, when I-found-out-I-was-gonna-have-Emma scared... But this is... fine. This is gonna be good.",0.651,Monica,Monica,False,0.159,"Oh yeah, well that too...",0.637,Monica,Monica,False,0.159
+s10_e15_c12_u000,Ross,What?,0.577,Chandler,Monica,False,0.124,"No, no, no, you don't understand. I have decided to stay here and finish my book.",0.407,Chandler,Monica,False,0.149
+s10_e15_c12_u000,Ross,You really think so?,0.453,Chandler,Monica,False,0.133,"No-no-no, no-no-no-no, I don't want it, I don't want it, I-I can't do it!",0.593,Joey,Monica,False,0.169
+s10_e15_c12_u000,Ross,But I already told Person D that I would come back...,0.651,Chandler,Monica,False,0.146,"Oh my God! Oh, this is so hard!",0.743,Chandler,Monica,False,0.159
+s10_e15_c12_u000,Ross,All right. ALL RIGHT! I'm gonna do it. I'm gonna go to Paris.,0.651,Chandler,Monica,False,0.153,"Oh my God, what am I gonna say to him?",0.731,Chandler,Monica,False,0.162
+s10_e15_c12_u000,Ross,"Yeah! I'm going to Paris. Thank you, Person B!",0.679,Chandler,Monica,False,0.156,"Oh my God, I am going to Paris!!",0.706,Chandler,Monica,False,0.142
+s10_e15_c12_u000,Ross,"Oh! Oh, I'm so happy.",0.743,Monica,Monica,False,0.159,What?,0.577,Chandler,Monica,False,0.124
+s10_e16_c11_u000,Ross,What?,0.577,Chandler,Monica,False,0.124,"Oh, come on, you're not gonna make this hard for me!",0.755,Chandler,Monica,False,0.155
+s10_e16_c11_u000,Ross,Person B...,0.622,Chandler,Monica,False,0.133,"Yeah, and I'm sorry about that, but-but what about my sister?",0.5,Chandler,Monica,False,0.156
+s10_e17_c02_u000,Ross,Shh.. Go back to sleep. I have to go home.,0.5,Chandler,Monica,False,0.157,Hi.,0.651,Joey,Monica,False,0.138
+s10_e17_c02_u000,Ross,It really was. You've learned some new moves!,0.223,Chandler,Monica,False,0.146,"Yeah, you know what else would be amazing? If you'd just leave me alone!",0.777,Chandler,Monica,False,0.145
+s10_e17_c02_u000,Ross,Ah.,0.531,Chandler,Monica,False,0.131,I knew you were kidding!,0.484,Chandler,Monica,False,0.129
+s10_e17_c02_u000,Ross,I know!,0.608,Chandler,Monica,False,0.138,"Well you know what, I'm sorry if I laughed at your book but...",0.808,Chandler,Monica,False,0.148
+s10_e17_c04_u000,Ross,Hey.,0.281,Joey,Monica,False,0.124,Hi.,0.651,Joey,Monica,False,0.138
+s10_e17_c04_u000,Ross,Good. You?,0.469,Joey,Monica,False,0.137,"Oh, I slept great.",0.469,Chandler,Monica,False,0.149
+s10_e17_c04_u000,Ross,You too. Last night was just wonderful.,0.469,Chandler,Monica,False,0.138,"Well, I'm not a morning person.",0.651,Chandler,Monica,False,0.133
+s10_e17_c04_u000,Ross,I woke up today with the biggest smile on my face.,0.407,Chandler,Monica,False,0.151,"Yeah, you were great.",0.5,Chandler,Monica,False,0.146
+s10_e17_c04_u000,Ross,"Uh-huh. I know. It was just, it was just the perfect way to say goodbye.",0.593,Chandler,Monica,False,0.164,Yeah.,0.608,Joey,Monica,False,0.133
+s01_e01_c01_u001,Monica,"Oh God... well, it started about a half hour before the wedding. I was in the room where we were keeping all the presents, and I was looking at this gravy boat. This really gorgeous Lamauge gravy boat. When all of a sudden- Sweet 'n' Lo?- I realized that I was more turned on by this gravy boat than by Person D! And then I got really freaked out, and that's when it hit me: how much Person D looks like Mr. Potato Head. Y'know, I mean, I always knew looked familiar, but... Anyway, I just had to get out of there, and I started wondering 'Why am I doing this, and who am I doing this for?'. So anyway I just didn't know where to go, and I know that you and I have kinda drifted apart, but you're the only person I knew who lived here in the city.",0.777,Phoebe,Ross,False,0.163,"Well, I-I didn't know what to do!",0.719,Chandler,Monica,True,0.183
+s01_e01_c01_u001,Monica,"Ooh, I was kinda hoping that wouldn't be an issue...",0.5,Chandler,Monica,True,0.175,That's right.,0.438,Chandler,Monica,True,0.19
+s01_e01_c13_u001,Monica,"Uh, credit card.",0.484,Chandler,Monica,True,0.183,"Oh come on, do you think I just stole them?!",0.731,Chandler,Monica,True,0.194
+s01_e01_c13_u001,Monica,Um... my... father.,0.407,Other,Monica,True,0.165,My mom.,0.407,Chandler,Monica,True,0.19
+s01_e04_c05_u001,Monica,What's that?,0.469,Chandler,Monica,True,0.18,"Uh, yeah, that sounds great.",0.407,Other,Monica,True,0.167
+s01_e04_c05_u001,Monica,Okay.,0.562,Joey,Monica,True,0.179,No thanks!,0.438,Joey,Monica,True,0.195
+s01_e04_c05_u001,Monica,"Oh, God, ask them what they want.",0.719,Chandler,Monica,True,0.191,"Oh! Okay, I'll get that.",0.693,Other,Monica,True,0.148
+s01_e04_c05_u001,Monica,But I haven't used my card in weeks!,0.5,Chandler,Monica,True,0.193,"Okay, okay, that's fine. I'll just talk to them later.",0.706,Chandler,Monica,True,0.177
+s01_e04_c05_u001,Monica,"They wanna know if I'm okay. Okay.. they wanna know if I'm okay, okay, let's see. Well, let's see, the FICA guys took all my money, everyone I know is either getting married, or getting promoted, or getting pregnant, and I'm getting coffee! And it's not even for me! So if that sounds like I'm okay, okay, then you can tell them I'm okay, okay?",0.755,Monica,Monica,True,0.184,"Okay, what did they say?",0.516,Chandler,Monica,True,0.19
+s01_e04_c05_u001,Monica,"Alright, c'mon! Let's play Twister!",0.407,Chandler,Monica,True,0.169,What?!,0.679,Joey,Monica,True,0.191
+s01_e09_c10_u001,Monica,We're waiting for you to open the door. You got the keys.,0.245,Chandler,Monica,True,0.171,I don't know! You wanted to carve it with me!,0.622,Chandler,Monica,True,0.19
+s01_e09_c10_u001,Monica,"Yes, you do. When we left, you said, ""got the keys.""",0.531,Chandler,Monica,True,0.174,Well who does?,0.693,Chandler,Monica,True,0.177
+s01_e09_c10_u001,Monica,"No, no, no, you said, ""got the keys"".",0.531,Chandler,Monica,True,0.185,"You know what, it doesn't matter because I have them.",0.651,Chandler,Monica,True,0.181
+s01_e15_c01_u001,Monica,Yeah?,0.562,Joey,Monica,True,0.19,Yes?,0.5,Joey,Monica,True,0.183
+s01_e15_c01_u001,Monica,Oh! That's why. I'm sorry!,0.743,Other,Monica,True,0.179,I don't know!,0.562,Chandler,Monica,True,0.174
+s01_e15_c10_u001,Monica,Who was that?,0.5,Chandler,Monica,True,0.188,"Okay, okay, come here.",0.593,Joey,Monica,True,0.176
+s01_e15_c10_u001,Monica,Oh... that's too bad. Bye bye.,0.637,Other,Monica,True,0.133,Ohh!,0.755,Other,Monica,True,0.166
+s01_e15_c10_u001,Monica,No.,0.516,Joey,Monica,True,0.188,What?!,0.679,Joey,Monica,True,0.191
+s01_e15_c10_u001,Monica,"Mon. I wish I could, but I've made plans to walk around.",0.469,Chandler,Monica,True,0.166,"Sorry, I can't afford to pay you twelve dollars an hour.",0.335,Chandler,Monica,True,0.181
+s01_e15_c10_u001,Monica,Done.,0.438,Joey,Monica,True,0.179,Well maybe I don't want to be with someone who would take advantage of me like that.,0.777,Chandler,Monica,True,0.194
+s01_e21_c02_u001,Monica,What?,0.577,Chandler,Monica,True,0.18,"Well, if you're so unhappy about it why don't you just stop seeing her?",0.622,Chandler,Monica,True,0.188
+s01_e21_c02_u001,Monica,You're not an artist.,0.335,Chandler,Monica,True,0.191,"Well, that's nice.",0.593,Chandler,Monica,True,0.183
+s01_e21_c02_u001,Monica,"Oh, Person C, c'mon, you do cool things.",0.755,Chandler,Monica,True,0.175,"Well, why don't you try?",0.608,Chandler,Monica,True,0.174
+s01_e21_c02_u001,Monica,"Oh, it's so late for 'Shall we'...",0.469,Chandler,Monica,True,0.183,Yes.,0.531,Joey,Monica,True,0.195
+s01_e21_c02_u001,Monica,Nooo...,0.622,Joey,Monica,True,0.173,"Well, y'know what, maybe you should just make a list of everything that you do that is artistic and then we can see how that compares to mine.",0.622,Chandler,Monica,True,0.181
+s01_e24_c08_u001,Monica,Yeah.,0.608,Joey,Monica,True,0.171,"No-no, I got it at that little boutique in Paris.",0.469,Chandler,Monica,True,0.195
+s01_e24_c08_u001,Monica,From you. I exchanged the blouse you got me.,0.531,Chandler,Monica,True,0.184,Person B.,0.531,Chandler,Monica,True,0.186
+s01_e24_c08_u001,Monica,"Uh, yeah. Uh, Person C, y'know, honey, I've been thinking about it and I've decided thisthis whole Person B thing, it's just not a good idea.",0.881,Other,Monica,True,0.181,Yep.,0.438,Joey,Monica,True,0.179
+s01_e24_c08_u001,Monica,"Because, I feel like I wouldn't just be going out with him. I would be going out with all of you. Oh, and there would just be all this pressure, and I don't wanna...",0.706,Monica,Monica,True,0.2,Because we have so much to lose!,0.269,Chandler,Monica,True,0.179
+s01_e24_c08_u001,Monica,"Person C, nothing has even happened yet, and you're already so...",0.755,Chandler,Monica,True,0.173,Oh God.,0.651,Monica,Monica,True,0.184
+s02_e02_c08_u001,Monica,They took Person D to the park. Where've you been?,0.392,Chandler,Monica,True,0.179,I don't know!,0.562,Chandler,Monica,True,0.174
+s02_e02_c08_u001,Monica,"Oh, no problem. You can borrow it, by the way. Here are your keys, hon.",0.706,Other,Monica,True,0.173,"Oh, thank you!",0.679,Other,Monica,True,0.181
+s02_e02_c08_u001,Monica,"Mon, if uh you were at lunch alone, how come it cost you uh 53 dollars?",0.622,Chandler,Monica,True,0.19,So how was work?,0.5,Chandler,Monica,True,0.203
+s02_e02_c08_u001,Monica,And sorta just put the receipt back in your pocket?,0.516,Chandler,Monica,True,0.174,I knew that.,0.562,Chandler,Monica,True,0.196
+s02_e02_c08_u001,Monica,"Person C, what is with you? Who'd you have lunch with?",0.755,Chandler,Monica,True,0.19,"Okay, so I'll call the bank.",0.5,Chandler,Monica,True,0.18
+s02_e02_c08_u001,Monica,Who?,0.547,Joey,Monica,True,0.191,What?!,0.679,Joey,Monica,True,0.191
+s02_e02_c08_u001,Monica,What?!,0.679,Joey,Monica,True,0.191,"Person B, that was a date!",0.731,Chandler,Monica,True,0.179
+s02_e02_c08_u001,Monica,You were with Person G?,0.484,Chandler,Monica,True,0.18,Why didn't you tell me that yesterday when I was freaking out about it?,0.577,Chandler,Monica,True,0.19
+s02_e02_c08_u001,Monica,Oh. Oh my God.,0.637,Other,Monica,True,0.181,Shopping?!,0.531,Chandler,Monica,True,0.186
+s02_e02_c08_u001,Monica,"Yeah, right. Sure!",0.577,Joey,Monica,True,0.199,Well you know what it meant to me.,0.651,Chandler,Monica,True,0.184
+s02_e02_c08_u001,Monica,"Oh, please, you wanted to get caught.",0.706,Chandler,Monica,True,0.179,"Well, I guess that's what happens when you play doctor with your brother's girlfriend.",0.484,Chandler,Monica,True,0.186
+s02_e02_c08_u001,Monica,"Oh, so you just sort of happened to leave it in here?",0.637,Chandler,Monica,True,0.194,Yes it is.,0.5,Joey,Monica,True,0.184
+s02_e02_c08_u001,Monica,"Ok, Person C. I just have to know one thing. Did you go with her to Bloomingdale's? Oh! Ok, ok, ok, I just really, uh, I just really need to not be with you right now.",0.835,Other,Monica,True,0.177,"Oh, yeah.",0.5,Monica,Monica,True,0.18
+s02_e03_c06_u001,Monica,"What? Come on, it's not like I'm asking for this girly clock or anything, which, by the way, I also think is very cool.",0.531,Chandler,Monica,True,0.188,"Okay, fine, you can have it.",0.622,Chandler,Monica,True,0.187
+s02_e03_c06_u001,Monica,"Well, what about my stuff?",0.593,Chandler,Monica,True,0.198,"Oh, no it does! Look, it goes great with that little picture of you and Person D, with your tongue hanging out.",0.562,Chandler,Monica,True,0.185
+s02_e03_c06_u001,Monica,"You still think of it as your apartment, don't you?",0.335,Chandler,Monica,True,0.185,"Oh, well then why don't you get me some stuff!",0.651,Chandler,Monica,True,0.173
+s02_e03_c06_u001,Monica,"Yes you do. You think of it as your apartment, and I'm just somebody who rents a room.",0.294,Chandler,Monica,True,0.186,Ohhhh...,0.777,Other,Monica,True,0.166
+s02_e03_c06_u001,Monica,"Ok, while you ""mmm"" on it for awhile, I'm gonna go find a place for my new lamp.",0.593,Chandler,Monica,True,0.174,Ohhh!,0.731,Joey,Monica,True,0.177
+s02_e03_c09_u001,Monica,What?,0.577,Chandler,Monica,True,0.18,"No, what?",0.562,Joey,Monica,True,0.176
+s02_e03_c09_u001,Monica,"Person C, let it go.",0.622,Chandler,Monica,True,0.179,"Oh my God! Oh, I love that game!",0.706,Chandler,Monica,True,0.187
+s02_e03_c09_u001,Monica,"Well, then, you'll just have to eat the other lamps.",0.423,Chandler,Monica,True,0.176,Oh yeah.,0.562,Monica,Monica,True,0.18
+s02_e05_c07_u001,Monica,"Oh yeah. I used to babysit him. Hey, how's his dad?",0.392,Chandler,Monica,True,0.173,Oh my God! The little person that I went out with in high school?!,0.743,Chandler,Monica,True,0.186
+s02_e05_c07_u001,Monica,On someone's lips? Where'd you get the hickey?,0.407,Chandler,Monica,True,0.19,Oh my God!,0.469,Chandler,Monica,True,0.177
+s02_e05_c07_u001,Monica,What party?,0.423,Chandler,Monica,True,0.184,Ohhh!,0.731,Joey,Monica,True,0.177
+s02_e08_c01_u001,Monica,It was unbelievable!,0.423,Chandler,Monica,True,0.188,"I know, it was great!",0.577,Chandler,Monica,True,0.193
+s02_e08_c05_u001,Monica,"Did uh, Person B call?",0.438,Chandler,Monica,True,0.18,Hi!,0.818,Joey,Monica,True,0.163
+s02_e08_c05_u001,Monica,"Why didn't he call? He's gonna stay with Person D, isn't he? He's gonna stay with her and she's going to be all, ""Hi, I'm Person D, Person B picked me, and we're gonna to get married, have a lot of kids and dig up stuff together.""",0.321,Chandler,Monica,True,0.19,"Oh, well, you know what, forget it, I am not gonna go.",0.881,Chandler,Monica,True,0.183
+s02_e10_c04_u001,Monica,"What, isn't he sober?",0.469,Chandler,Monica,True,0.193,"Oh, I love Person D.",0.622,Chandler,Monica,True,0.18
+s02_e10_c04_u001,Monica,"Ohhh, OK.",0.706,Other,Monica,True,0.179,So you had a good time with him?,0.438,Chandler,Monica,True,0.193
+s02_e16_c14_u001,Monica,Is Person B here?,0.484,Chandler,Monica,True,0.177,Nope.,0.407,Joey,Monica,True,0.185
+s02_e16_c14_u001,Monica,"Oh really, OK.",0.693,Other,Monica,True,0.172,What?!,0.679,Joey,Monica,True,0.191
+s02_e19_c11_u001,Monica,"Ok, ok, ok, moving on, moving on, next question. Ok number 29, have you ever betrayed another goddess for a lightning bearer? Ok, number 30.",0.182,Other,Monica,True,0.162,"Yeah, I'm sorry.",0.622,Monica,Monica,True,0.204
+s02_e19_c11_u001,Monica,"Not uh, not to my recollection.",0.378,Other,Monica,True,0.144,"Alright, alright, alright.",0.335,Joey,Monica,True,0.179
+s02_e19_c11_u001,Monica,Only 'cause you took up half the circle.,0.378,Chandler,Monica,True,0.193,Oh yeah!,0.531,Chandler,Monica,True,0.17
+s03_e11_c04_u001,Monica,"Oh, I wanna quit, but then I think I should stick it out, then I think why would such a person stay in such a demeaning job, just because it's remotely related to the field they're interested in.",0.593,Chandler,Monica,True,0.191,I mean you have no idea how much I hate it.,0.622,Chandler,Monica,True,0.19
+s03_e11_c04_u001,Monica,"Oh honey, come on, I'm sorry, I didn't.... I don't mind paying my dues, y'know, its just how much am I gonna learn about fashion by walking Person G, the arthritic seamstress, to the bathroom.",0.881,Monica,Monica,True,0.196,"Ohhhh, you were so sweet to me when I was in high school.",0.731,Chandler,Monica,True,0.175
+s03_e25_c05_u001,Monica,What?!,0.679,Joey,Monica,True,0.191,"Oh, y'know, you and me, we were just having a little talk about our future.",0.622,Chandler,Monica,True,0.178
+s03_e25_c05_u001,Monica,"Oh, come on!",0.651,Chandler,Monica,True,0.184,"Yeah, what about it?",0.516,Joey,Monica,True,0.19
+s03_e25_c05_u001,Monica,"Person C, please?",0.693,Joey,Monica,True,0.179,Yeah! And he's a great kisser too!,0.679,Chandler,Monica,True,0.185
+s03_e25_c05_u001,Monica,"He is, isn't he? I don't know, I don't know, I mean maybe it's just being here at the beach together or, I don't know. But it's like something...",0.731,Chandler,Monica,True,0.176,Who?,0.547,Joey,Monica,True,0.191
+s04_e04_c01_u001,Monica,What?,0.577,Chandler,Monica,True,0.18,Hi!,0.818,Joey,Monica,True,0.163
+s04_e04_c01_u001,Monica,"Oh yeah, I know, but the garbage was full.",0.706,Chandler,Monica,True,0.187,"Oh my God, I am so sorry!",0.719,Monica,Monica,True,0.196
+s04_e04_c01_u001,Monica,"Well, I thought you liked doing it.",0.622,Chandler,Monica,True,0.19,"No, not once.",0.516,Joey,Monica,True,0.198
+s04_e04_c01_u001,Monica,Right!,0.547,Joey,Monica,True,0.181,The door is not on the left.,0.378,Chandler,Monica,True,0.196
+s04_e05_c12_u001,Monica,Well where's Amanda?,0.562,Chandler,Monica,True,0.199,"Oh well, I guess it's a good thing we didn't have sex then!",0.693,Chandler,Monica,True,0.178
+s04_e05_c12_u001,Monica,"I mean y'know, I'm thinking. You could bring her, and you guys could go up to your old room, and not make out.",0.622,Chandler,Monica,True,0.175,What?!,0.679,Joey,Monica,True,0.191
+s04_e14_c09_u001,Monica,"See, I don't know, for me it would have to Chantal.",0.438,Chandler,Monica,True,0.181,Ohh...,0.777,Other,Monica,True,0.176
+s04_e14_c09_u001,Monica,"Oh my goodness, she had the smoothest skin! I mean when I stuck that dollar bill in her g-string and grazed her thigh...",0.562,Chandler,Monica,True,0.175,"She was just, I mean she was just so smart and so beautiful.",0.5,Chandler,Monica,True,0.175
+s04_e15_c08_u001,Monica,No. But I was showing him some cufflinks and I felt his pulse.,0.679,Chandler,Monica,True,0.19,Noo...he broke up with her!,0.622,Chandler,Monica,True,0.181
+s04_e15_c08_u001,Monica,What are these?,0.453,Chandler,Monica,True,0.206,"Oh, come on, that is so not true.",0.679,Chandler,Monica,True,0.191
+s04_e15_c08_u001,Monica,"Okay, okay, okay should I be scared?",0.423,Chandler,Monica,True,0.183,Oh my God! That is so cool!,0.531,Chandler,Monica,True,0.173
+s04_e15_c08_u001,Monica,Wow! If only more people knew.,0.5,Chandler,Monica,True,0.196,"Oh my God, you're not trying to electrocute me are you?",0.622,Chandler,Monica,True,0.185
+s04_e15_c11_u001,Monica,What-what are-what are these?,0.577,Joey,Monica,True,0.174,"Well, I guess it's official.",0.562,Chandler,Monica,True,0.181
+s04_e15_c11_u001,Monica,I don't care! The wires have come loose in your head!,0.469,Chandler,Monica,True,0.192,So what?,0.5,Chandler,Monica,True,0.196
+s04_e15_c11_u001,Monica,And did you?!,0.547,Chandler,Monica,True,0.177,Oohh!,0.679,Joey,Monica,True,0.18
+s04_e21_c28_u001,Monica,"Yeah. It's just gonna be too hard. Y'know? I mean, it's Person B. How can I watch him get married? Y'know it's just, it's for the best, y'know it is, it's... Y'know, plus, somebody's got to stay here with Phoebe! Y'know she's gonna be pretty big by then, and she needs someone to help her tie her shoes; drive her to the hospital in case she goes into labour.",0.706,Monica,Monica,True,0.203,"No, I can't!",0.608,Joey,Monica,True,0.198
+s04_e21_c28_u001,Monica,"I know. Yeah, see, there's so much to do and I have so little time to do it in.",0.679,Chandler,Monica,True,0.192,"Ohh, you're right, you're right.",0.777,Monica,Monica,True,0.177
+s04_e24_c19_u001,Monica,"Person B said my name up there, I mean, come on, I just can't pretend that didn't happen can I?",0.706,Chandler,Monica,True,0.176,Yeah. Do you think that we should invite Person D to our wedding?,0.577,Chandler,Monica,True,0.186
+s04_e24_c19_u001,Monica,"Person C, what should I do?",0.719,Chandler,Monica,True,0.179,Okay.,0.562,Joey,Monica,True,0.179
+s04_e24_c19_u001,Monica,What?,0.577,Chandler,Monica,True,0.18,What's the right thing?,0.349,Chandler,Monica,True,0.184
+s04_e24_c19_u001,Monica,"Whoa, wait, listen, I think I'm just gonna talk to Person B about what he think it meant.",0.622,Chandler,Monica,True,0.169,"Yeah, well, you know what, I think I need a drink.",0.755,Chandler,Monica,True,0.176
+s04_e24_c19_u001,Monica,"Okay, you're right. You're right. You can't help me.",0.706,Joey,Monica,True,0.18,"Oh my God, oh my God, oh my God, oh my God.",0.665,Chandler,Monica,True,0.173
+s05_e04_c01_u001,Monica,"Since when do take naps in that position. Oh God Person C, tell me you were waiting for a guy! Please tell me you were waiting for a guy!",0.777,Monica,Monica,True,0.188,What?!,0.679,Joey,Monica,True,0.191
+s05_e04_c01_u001,Monica,"That cute waiter guy from your restaurant, the one that looks like a non-threatening Person D?",0.407,Chandler,Monica,True,0.171,Noo!,0.608,Chandler,Monica,True,0.171
+s05_e04_c01_u001,Monica,"Y'know what, just give me a second and I'll be out of your hair. I'm just gonna grab a jacket. When I get back, I want every little detail. Maybe that's him.",0.593,Chandler,Monica,True,0.177,Person B!,0.577,Joey,Monica,True,0.172
+s05_e04_c01_u001,Monica,Why aren't you guys at the movie?,0.378,Chandler,Monica,True,0.191,Oh my God!,0.469,Chandler,Monica,True,0.177
+s05_e07_c09_u001,Monica,Don't let him in! I'm supposed to be at a regatta gala.,0.407,Chandler,Monica,True,0.179,"Oh, that's great!",0.593,Monica,Monica,True,0.184
+s05_e07_c09_u001,Monica,What? What kind of a regatta gala starts at night?!,0.453,Chandler,Monica,True,0.179,"No, no, he'll know I lied!",0.622,Chandler,Monica,True,0.181
+s05_e10_c06_u001,Monica,I just saw Person D getting on the subway with a girl and he had his arm around her.,0.593,Chandler,Monica,True,0.173,"Oh, not much, you?",0.562,Joey,Monica,True,0.177
+s05_e10_c06_u001,Monica,"Well, you should be, this is all your fault! You meddled in our relationship!!",0.731,Chandler,Monica,True,0.188,"It's okay, because she was so pretty!",0.516,Chandler,Monica,True,0.181
+s05_e10_c06_u001,Monica,"No, but I was doing my thing and everything was going according to the plan!",0.269,Chandler,Monica,True,0.19,I-I did too!,0.531,Joey,Monica,True,0.184
+s05_e10_c06_u001,Monica,"She was kinda stupid. You're right. All right, I'm just gonna go on the date. I'm gonna go on the date. That is the new plan.",0.531,Joey,Monica,True,0.184,Oohh.,0.665,Phoebe,Monica,True,0.17
+s05_e12_c13_u001,Monica,Hey! Hi!,0.622,Joey,Monica,True,0.157,"Hey, hey, you guys!",0.321,Joey,Monica,True,0.179
+s05_e12_c13_u001,Monica,"Well, I was actually-I-I came over here to-to borrow this lamp. To umm, look at my books, y'know, see them a little better.",0.651,Other,Monica,True,0.163,I'm with the caterers.,0.294,Chandler,Monica,True,0.193
+s05_e12_c13_u001,Monica,Yeah!,0.562,Joey,Monica,True,0.179,Hey!,0.307,Joey,Monica,True,0.163
+s05_e12_c13_u001,Monica,Oh! What a great way to earn some extra pocket money.,0.637,Chandler,Monica,True,0.182,Oh yeah?,0.547,Joey,Monica,True,0.18
+s05_e12_c13_u001,Monica,"That's good enough. Right? Okay, well umm, I'm gonna go look at my books!",0.593,Other,Monica,True,0.169,New work?,0.438,Chandler,Monica,True,0.186
+s05_e12_c13_u001,Monica,Okay.,0.562,Joey,Monica,True,0.179,Okay.,0.562,Joey,Monica,True,0.179
+s05_e20_c08_u001,Monica,"No, wait. Wait.",0.562,Joey,Monica,True,0.177,"No, no, you're not gonna leave!",0.608,Chandler,Monica,True,0.185
+s05_e20_c08_u001,Monica,"No, Person C! Person C! We have to fix this!",0.593,Joey,Ross,False,0.155,We're not going anywhere until you tell me what happened with Person D last night!,0.593,Chandler,Monica,True,0.182
+s05_e20_c08_u001,Monica,Yeah well unless we tell him.,0.637,Chandler,Monica,True,0.196,What?,0.577,Chandler,Monica,True,0.18
+s05_e21_c04_u001,Monica,Yeah?,0.562,Joey,Monica,True,0.19,"Yeah, what is it?",0.547,Joey,Monica,True,0.182
+s05_e21_c04_u001,Monica,"Well, it's my cat.",0.622,Chandler,Monica,True,0.2,"Well, I don't know, I think maybe there was a mugging outside the club and I tried to fight them off.",0.593,Chandler,Monica,True,0.192
+s05_e21_c04_u001,Monica,"Oh yeah, I got a cat.",0.484,Chandler,Monica,True,0.191,"Oh no-no-no-no, he didn't claw me, I fell into the sandbox.",0.706,Chandler,Monica,True,0.187
+s05_e22_c04_u001,Monica,"All right, I'm outta here!",0.363,Chandler,Monica,True,0.171,An eye removal machine?!,0.245,Chandler,Monica,True,0.181
+s06_e09_c03_u001,Monica,Nothing?,0.5,Chandler,Monica,True,0.186,Hey!,0.307,Joey,Monica,True,0.163
+s06_e09_c03_u001,Monica,"So, if-if I mess this up, there's nothing else for dessert?",0.294,Chandler,Monica,True,0.176,"Well, thank you.",0.637,Other,Monica,True,0.175
+s06_e09_c03_u001,Monica,"Wow, Person C, I love that, you really have faith in me. Thank you. Technical question, how do you know when uh, the butter's done?",0.731,Chandler,Monica,True,0.183,"Oh, I always mess things up!",0.622,Chandler,Monica,True,0.187
+s06_e14_c06_u001,Monica,Absolutely not.,0.5,Chandler,Monica,True,0.19,Oh I know! We should watch it and then we will not have to do this again.,0.679,Chandler,Monica,True,0.178
+s06_e14_c06_u001,Monica,Probably just the first half.,0.349,Chandler,Monica,True,0.185,No! We're not gonna watch it!,0.593,Chandler,Monica,True,0.191
+s06_e23_c06_u001,Monica,"Like a little girl. I know. I know. I know. This is all my fault; I wanted him to open up. But God, I didn't know that I was gonna unleash this-this weepy, clingy, moist monster!",0.731,Monica,Monica,True,0.206,"I'm sorry, but when you said that you were going to propose to her, I thought you meant tomorrow night.",0.438,Chandler,Monica,True,0.173
+s06_e23_c06_u001,Monica,What's the other one?,0.363,Chandler,Monica,True,0.191,"Okay, you're on.",0.407,Joey,Monica,True,0.173
+s06_e23_c06_u001,Monica,"Oh that's right. You're the talker. Anyway uh, great idea! Umm, I gotta go to the store; I told him that I would buy him some more tissues.",0.562,Other,Monica,True,0.169,"Well, maybe if we have sex, then I'll stop crying.",0.622,Chandler,Monica,True,0.182
+s06_e23_c06_u001,Monica,No you don't!,0.531,Chandler,Monica,True,0.19,No!,0.562,Joey,Monica,True,0.179
+s07_e02_c10_u001,Monica,Well what?! How-how much is it?!,0.788,Joey,Monica,True,0.193,No!,0.562,Joey,Monica,True,0.179
+s07_e02_c10_u001,Monica,Ohh! Really?!,0.777,Joey,Monica,True,0.18,"Oh God, Person B I can't do this again!",0.867,Chandler,Monica,True,0.183
+s07_e02_c10_u001,Monica,"Ohh, you guys are so made for each other.",0.731,Chandler,Monica,True,0.187,No way! I don't believe it!,0.453,Chandler,Monica,True,0.185
+s07_e04_c02_u001,Monica,Yeah!,0.562,Joey,Monica,True,0.179,"Yeah, yeah I do.",0.593,Joey,Monica,True,0.188
+s07_e06_c01_u001,Monica,"Okay, bla-bla-bla-bla!! Who is it?!",0.531,Chandler,Monica,True,0.159,Oh my God!,0.469,Chandler,Monica,True,0.177
+s07_e06_c01_u001,Monica,Uh-hmm.,0.637,Joey,Monica,True,0.177,"Oh, I'm sorry, did you forget that you are not getting married?",0.706,Other,Monica,True,0.179
+s07_e06_c01_u001,Monica,Yeah that's actually a pretty good idea.,0.469,Chandler,Monica,True,0.174,Hmm.,0.562,Joey,Monica,True,0.165
+s07_e06_c01_u001,Monica,"Well of course we will help you decide! We will do anything we can to help you! Now, I would like to make a toast, to the future Mrs. Person D , my best friend, and truly one of the nicest people that...",0.5,Monica,Monica,True,0.2,What?!,0.679,Joey,Monica,True,0.191
+s07_e06_c01_u001,Monica,Fine!,0.547,Chandler,Monica,True,0.177,What?,0.577,Chandler,Monica,True,0.18
+s07_e21_c03_u001,Monica,"Well, I like the pretty little drawing of you in the wedding dress.",0.608,Chandler,Monica,True,0.181,"Oh no, you still haven't written your vows?",0.438,Chandler,Monica,True,0.194
+s07_e24_c05_u001,Monica,I know. At dusk. That's such a hard time for me.,0.5,Chandler,Monica,True,0.182,Oh God!,0.637,Chandler,Monica,True,0.173
+s07_e24_c05_u001,Monica,Okay. But wait!,0.622,Joey,Monica,True,0.184,Oh yeah.,0.562,Monica,Monica,True,0.18
+s07_e24_c05_u001,Monica,Let's go to lunch.,0.392,Chandler,Monica,True,0.177,Can you give me your keys?,0.423,Chandler,Monica,True,0.184
+s07_e24_c05_u001,Monica,Right.,0.531,Joey,Monica,True,0.181,"Oh come on, I'll pick you up at 12:30, we'll just have a little sandwich, and then you'll be fine.",0.706,Chandler,Monica,True,0.184
+s07_e24_c05_u001,Monica,"Okay. All right. Honey listen. When I tell you what I'm about to tell you, I need you to remember that we are all here for you and that we love you.",0.755,Chandler,Monica,True,0.18,"Oh, I just fell down.",0.622,Monica,Monica,True,0.199
+s07_e24_c05_u001,Monica,We can't find Person D...-'s vest. We can't find Person D's vest.,0.321,Chandler,Monica,True,0.168,Okay. Here it is.,0.484,Chandler,Monica,True,0.19
+s08_e20_c01_u001,Monica,"What?! You mean they're not coming to a social event where there's no men and there's no booze?! That's shocking! I don't care, as long as my mom's here.",0.5,Chandler,Monica,True,0.185,"Well, they better not have a baby anytime soon because I'm off for the next three weeks.",0.637,Chandler,Monica,True,0.186
+s08_e20_c01_u001,Monica,What?! My mom's not gonna be here?!,0.577,Chandler,Monica,True,0.191,Yes.,0.531,Joey,Monica,True,0.195
+s08_e20_c01_u001,Monica,My God!,0.469,Chandler,Monica,True,0.177,What?! What? What?,0.706,Joey,Monica,True,0.183
+s09_e04_c07_u000,Monica,man sharks. I always knew there was something weird about that dude. But you promised to love him no matter what.,0.245,Chandler,Monica,True,0.173,Oh my God!,0.469,Chandler,Monica,True,0.177
+s09_e04_c07_u000,Monica,"Ah! You know what honey guys are just different, they like things that we can't understand, you know I once dated this guy who wanted to pretend he was an archeologist and I was a naughty cave woman that he unfroze from a block of ice.",0.818,Chandler,Monica,True,0.175,Well it doesn't sound so bad.,0.577,Chandler,Monica,True,0.177
+s09_e04_c07_u000,Monica,yeah I didn't disguise that very well did i.,0.407,Chandler,Monica,True,0.186,"Noooo, this is before he had a brother, so it wasn't even incest.",0.307,Chandler,Monica,True,0.186
+s09_e12_c09_u000,Monica,"God, I hope he doesn't show up. Of course he's not gonna show up, the guy hates me.",0.407,Chandler,Monica,True,0.173,Yeah!,0.562,Joey,Monica,True,0.179
+s09_e12_c09_u000,Monica,What?,0.577,Chandler,Monica,True,0.18,Yeah.,0.608,Joey,Monica,True,0.171
+s09_e12_c09_u000,Monica,"Oh, Person C, you think Skippy liked you? Honey, all those buys had a bet to see if he can knock you over.",0.881,Chandler,Monica,True,0.182,No! He-he has never liked me. I mean I wouldn't even let him touch my hand when we were in high school.,0.731,Chandler,Monica,True,0.18
+s09_e20_c01_u000,Monica,Do you think it's possible for two friends to fool around and... and not have it be a big deal?,0.378,Chandler,Monica,True,0.188,"Okay, do you think it's weird that I'm dating a guy who's been married before?",0.593,Chandler,Monica,True,0.192
+s09_e20_c01_u000,Monica,No reason.,0.423,Chandler,Monica,True,0.174,"Well, because we did it!",0.665,Chandler,Monica,True,0.184
+s09_e20_c01_u000,Monica,Yeah.,0.608,Joey,Monica,True,0.171,Okay!,0.547,Chandler,Monica,True,0.183
+s09_e20_c01_u000,Monica,"Nobody, forget it! Person A: Maybe.",0.407,Joey,Monica,True,0.173,Oh God!,0.637,Chandler,Monica,True,0.173
+s09_e20_c01_u000,Monica,Why? Seriously I did not understand a word that you said.,0.679,Chandler,Monica,True,0.198,Why not?!,0.438,Chandler,Monica,True,0.191
+s09_e21_c02_u000,Monica,"Oh, it's a gift certificate to this new SPA in SOHO.",0.577,Chandler,Monica,True,0.175,"Oh, I was just looking at some old pictures.",0.637,Chandler,Monica,True,0.194
+s09_e21_c02_u000,Monica,"Ah, why, now I can't get a massage? There are so many things that she disapproves of! I can't eat veal, I can't wear fur, I can't go hunting...",0.321,Monica,Monica,True,0.207,"I know, I was gonna give it to Emily but then I saw her get her own and I thought you should have it instead.",0.562,Chandler,Monica,True,0.192
+s09_e21_c02_u000,Monica,"Well, I would like to have the option!!",0.651,Chandler,Monica,True,0.181,Noooo!,0.593,Joey,Monica,True,0.187
+s10_e04_c02_u000,Monica,"No really, she didn't sleep well last night, so we can't wake her up.",0.5,Chandler,Monica,True,0.185,"Ok, come here, monkey.",0.378,Joey,Monica,True,0.191
+s10_e04_c03_u000,Monica,"Well, anyway, they make these great novelty cakes, in all different shapes, and if you give them a photo, they'll copy it in icing!",0.531,Chandler,Monica,True,0.185,Well thank God we didn't know each other back then.,0.608,Chandler,Monica,True,0.195
+s10_e04_c03_u000,Monica,Yes! On a cake shaped like a bunny.,0.349,Chandler,Monica,True,0.19,"Oh, no.",0.469,Monica,Monica,True,0.184
+s10_e10_c05_u000,Monica,"Oh-oh-oh, he's a transponce-transpondster!",0.407,Other,Monica,True,0.16,I don't know what that is.,0.484,Chandler,Monica,True,0.191
+s10_e10_c05_u000,Monica,"Y'know what, you are mean boys, who are just being mean!",0.622,Chandler,Monica,True,0.181,I thought you said 100 times.,0.484,Chandler,Monica,True,0.193
